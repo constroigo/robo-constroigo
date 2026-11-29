@@ -1,10 +1,10 @@
 {
   "tag": "ALERTA",
   "local": "GOIÂNIA",
-  "titulo": "Mabel busca R$ 1 bi para drenagem",
+  "titulo": "Mabel anuncia quase R$ 1 bi para drenagem",
   "patrocinador": "Siqueira Locação",
   "tema": "vermelho",
-  "fonte": "Fontes: Defesa Civil de Goiânia, O Hoje, O Popular, Jornal Opção e UFG",
+  "fonte": "Fonte: Prefeitura de Goiânia (Secom)",
   "reel": false,
   "cards": [
     {
@@ -12,18 +12,18 @@
       "credito_imagem": "Foto: divulgação / Prefeitura de Goiânia",
       "posicao_imagem": "center 35%",
       "tam_titulo": 70,
-      "titulo": "Mabel busca R$ 1 bilhão para enfrentar alagamentos e trânsito",
-      "texto": "Goiânia tem 135 pontos críticos de alagamento. A prefeitura quer empréstimos para drenagem, clima e mobilidade."
+      "titulo": "Mabel anuncia quase R$ 1 bilhão para obras de drenagem",
+      "texto": "Goiânia tem mais de 120 pontos de alagamento que se repetem há anos. As primeiras obras começam em 2027."
     },
     {
-      "chamada": "O tamanho do desafio",
-      "titulo": "Os números da drenagem em Goiânia",
+      "chamada": "O plano contra os alagamentos",
+      "titulo": "Onde entra o dinheiro",
       "itens": [
-        "135 pontos críticos de alagamento mapeados",
-        "Cerca de R$ 1 bi em empréstimos para drenagem, clima e mobilidade",
-        "R$ 590 mi do Fundo Clima (BNDES) para drenagem e áreas verdes",
-        "Marginal Botafogo: recuperação pode custar R$ 400 mi",
-        "Plano de Drenagem da UFG estima mais de R$ 3,2 bi em obras"
+        "Quase R$ 1 bi nos próximos orçamentos para drenagem",
+        "Córrego Botafogo: 3 bacias de amortecimento, licitações em andamento",
+        "Readequação do Botafogo: quase R$ 400 milhões",
+        "Ordem de prioridade: Botafogo, Cascavel e Capim Puba",
+        "Mais de 8 mil bueiros e galerias já limpos"
       ]
     },
     {
@@ -38,5 +38,5 @@
       "texto": "Na sua rua alaga? Conte nos comentários qual ponto precisa entrar na lista."
     }
   ],
-  "legenda": "🌧️ Goiânia tem 135 pontos críticos de alagamento, e a prefeitura busca cerca de R$ 1 bilhão para mudar esse cenário.\n\nO prefeito Sandro Mabel planeja contratar empréstimos que somam perto de R$ 1 bilhão para investimentos em drenagem, clima e mobilidade. Parte vem do Fundo Clima, operado pelo BNDES: um pedido de R$ 590 milhões à Câmara para drenagem, controle de cheias e áreas verdes.\n\n📊 O tamanho do desafio:\n• 135 pontos críticos de alagamento mapeados pela Defesa Civil\n• Recuperação da Marginal Botafogo pode custar cerca de R$ 400 milhões\n• O Plano Diretor de Drenagem feito pela UFG estima mais de R$ 3,2 bilhões em obras estruturantes\n\n🏗️ Drenagem é obra que não aparece depois de pronta, mas é ela que evita as cenas que vimos nesta semana. Galerias, bacias de contenção e manutenção das bocas de lobo precisam andar junto com o crescimento da cidade.\n\nNa sua região alaga? Conte nos comentários qual ponto precisa entrar na lista 👇\n\n➡️ Arraste para o lado.\n\n✍️ Por Higor Siqueira\n📰 Fontes: Defesa Civil de Goiânia, O Hoje, O Popular, Jornal Opção e UFG\n📸 Foto: divulgação / Prefeitura de Goiânia\n🤝 Oferecimento: Siqueira Locação\n\n#constroigo #alagamento #drenagem #infraestrutura #obraspublicas #engenhariacivil #construcaocivil #goiania #goias #chuva"
+  "legenda": "🌧️ Goiânia vai receber quase R$ 1 bilhão em obras de drenagem.\n\nO anúncio foi feito pelo prefeito Sandro Mabel na abertura do simpósio Goiânia Resiliente, na ESA/OAB-GO. Segundo a prefeitura, a capital tem mais de 120 pontos de alagamento que se repetem há anos, resultado de 10 a 15 anos sem as obras de drenagem necessárias.\n\n🏗️ O que está previsto:\n• Três grandes bacias de amortecimento no Córrego Botafogo, com licitações em andamento e obras a partir de 2027\n• Readequação do Botafogo, estimada em quase R$ 400 milhões\n• Melhorias no Córrego Cascavel, também com bacias de amortecimento\n• Ordem de prioridade: Marginal Botafogo, Marginal Cascavel e Capim Puba\n\nDrenagem é obra que não aparece depois de pronta, mas é ela que evita as cenas que vimos nesta semana. É também uma grande oportunidade para as empresas de engenharia, terraplenagem e equipamentos de Goiás.\n\nNa sua região alaga? Conte nos comentários qual ponto precisa entrar na lista 👇\n\n➡️ Arraste para o lado.\n\n✍️ Por Higor Siqueira\n📰 Fonte: Prefeitura de Goiânia (Secom)\n📸 Foto: divulgação / Prefeitura de Goiânia\n🤝 Oferecimento: Siqueira Locação\n\n#constroigo #alagamento #drenagem #infraestrutura #obraspublicas #engenhariacivil #construcaocivil #goiania #goias #chuva"
 }
