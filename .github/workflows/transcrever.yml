@@ -15,17 +15,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install faster-whisper "av<15"
+      - run: pip install faster-whisper numpy
       - name: Transcrever
         env:
           ARQ: ${{ inputs.arquivo }}
         run: |
           python - <<'PY'
-          import os
+          import os, subprocess, numpy as np
           from faster_whisper import WhisperModel
           arq = os.environ["ARQ"]
           m = WhisperModel("small", device="cpu", compute_type="int8")
-          segs, _ = m.transcribe(arq, language="pt", vad_filter=True)
+          raw = subprocess.run(["ffmpeg","-v","error","-i",arq,"-f","f32le","-ac","1","-ar","16000","-"],capture_output=True,check=True).stdout
+          audio = np.frombuffer(raw, dtype=np.float32)
+          segs, _ = m.transcribe(audio, language="pt", vad_filter=True)
           out = os.path.splitext(arq)[0] + ".txt"
           with open(out, "w") as f:
               for s in segs:
