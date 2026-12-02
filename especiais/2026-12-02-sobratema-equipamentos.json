@@ -18,45 +18,51 @@
     {
       "chamada": "Linha amarela em 2026",
       "titulo": "38,5 mil máquinas vendidas",
-      "texto": "Estimativa de dezembro da Sobratema, 10% acima de 2025 e perto do pico de 2022 (39,3 mil).",
+      "texto": "Estimativa de dezembro, 10% acima de 2025 e perto do pico de 2022.",
       "itens": [
-        "Retroescavadeiras: 11.824 (+11%)",
         "Escavadeiras hidráulicas: 10.003 (+15%)",
-        "Rolos compactadores: 2.510 (+11%)",
-        "Minicarregadeiras: 1.960 (+25%)",
-        "Todos os equipamentos: 61,5 mil unidades"
-      ]
+        "Retroescavadeiras: 11.824 (+11%)",
+        "Minicarregadeiras: 1.960 (+25%)"
+      ],
+      "imagem": "especiais/img/sobratema-evolucao.png",
+      "credito_imagem": "Gráfico: Constrói GO com dados da Sobratema",
+      "posicao_imagem": "center"
     },
     {
       "chamada": "Previsão para 2027",
       "titulo": "Linha amarela deve cair 4%",
       "itens": [
-        "Previsão de 36.970 máquinas vendidas",
-        "Motoniveladoras: -12% · Tratores de esteira: -9%",
-        "Retroescavadeiras: -5% · Escavadeiras: -2%",
-        "Caminhões fora de estrada: +22%, na contramão",
-        "Todos os equipamentos: 59,7 mil unidades"
-      ]
+        "Previsão de 36.970 máquinas",
+        "Motoniveladoras -12% e tratores de esteira -9%",
+        "Caminhões fora de estrada: +22%, na contramão"
+      ],
+      "imagem": "especiais/img/sobratema-variacao.png",
+      "credito_imagem": "Gráfico: Constrói GO com dados da Sobratema",
+      "posicao_imagem": "center"
     },
     {
       "chamada": "O termômetro do mercado",
       "titulo": "Crédito é o maior freio",
       "itens": [
-        "57,1% dos dealers apontam a dificuldade de aprovar crédito nos bancos como o que mais derruba as vendas",
-        "57,1% dos dealers dizem que o fim de 2026 está pior do que o esperado",
-        "41,9% dos usuários esperam fechar o ano com contratos abaixo do planejado",
-        "Para 29% dos usuários, os contratos até setembro foram piores que em 2025"
-      ]
+        "57,1% dos dealers: crédito difícil nos bancos",
+        "57,1% dizem que o fim de 2026 está pior que o esperado",
+        "41,9% dos usuários esperam contratos abaixo do plano"
+      ],
+      "imagem": "especiais/img/sobratema-credito.png",
+      "credito_imagem": "Gráfico: Constrói GO com dados da Sobratema",
+      "posicao_imagem": "center"
     },
     {
       "chamada": "Frota e aluguel",
       "titulo": "Máquina parada e frota alugada",
       "itens": [
-        "17% dos usuários têm mais de 40% da frota parada",
-        "45% alugam de 25% a 50% da frota, e 22% alugam mais da metade",
-        "Para 2027, 51,6% só vão comprar se fecharem novos contratos",
-        "16,1% vão prolongar a vida útil das máquinas que já têm"
-      ]
+        "17% têm mais de 40% da frota parada",
+        "45% alugam de 25% a 50% da frota",
+        "51,6% só compram em 2027 se fecharem contrato"
+      ],
+      "imagem": "especiais/img/sobratema-frota.png",
+      "credito_imagem": "Gráfico: Constrói GO com dados da Sobratema",
+      "posicao_imagem": "center"
     },
     {
       "chamada": "Olhar de quem está no canteiro",
