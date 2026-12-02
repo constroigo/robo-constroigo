@@ -12,6 +12,12 @@ from pathlib import Path
 from . import github, instagram
 
 
+
+def _titulo(post: dict) -> str:
+    """Título da issue igual ao card: destaque + manchete."""
+    d = (post.get('destaque') or '').strip()
+    return f"{d} {post['manchete']}" if d else post['manchete']
+
 def modo_manual() -> bool:
     """Com o arquivo data/modo-manual o robô só prepara o conteúdo; quem publica é o Higor."""
     return Path("data/modo-manual").exists() or os.environ.get("MODO_MANUAL", "").lower() == "sim"
@@ -82,7 +88,7 @@ def abrir(pasta: str) -> None:
         f"<!-- pasta: {pasta} -->"
     )
     numero = github.criar_issue(
-        f"[{horario}] {post['categoria'].title()}: {post['manchete'][:70]}",
+        f"[{horario}] {post['categoria'].title()}: {_titulo(post)[:70]}",
         corpo,
         ["aprovacao"],
     )
@@ -143,7 +149,7 @@ def _abrir_manual(pasta: str, post: dict) -> None:
         f"<!-- pasta: {pasta} -->"
     )
     numero = github.criar_issue(
-        f"📱 [{horario}] {post['categoria'].title()}: {post['manchete'][:65]}",
+        f"📱 [{horario}] {post['categoria'].title()}: {_titulo(post)[:65]}",
         corpo,
         ["aprovacao"],
     )
