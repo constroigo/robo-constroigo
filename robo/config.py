@@ -74,6 +74,8 @@ PATROCINADORES = [
     {"nome": "Recurso Sustentável", "logo": "assets/patrocinadores/recurso-sustentavel.png", "rodizio": False},
     {"nome": "Celha Pelá", "logo": "assets/patrocinadores/celha-pela.png", "rodizio": False,
      "contato": ["@celhapela · (62) 98124-5267", "pelarquitetura@gmail.com"]},
+    {"nome": "XCO Engenharia", "logo": "assets/patrocinadores/xco-engenharia.png", "rodizio": False,
+     "contato": ["Engª Pollyana Carvalho · vistorias e laudos", "bit.ly/Whatsapp-Pollyana"]},
 ]
 
 # Anunciante preferido por assunto do post (o resto entra em rodízio).

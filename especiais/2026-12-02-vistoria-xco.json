@@ -1,0 +1,67 @@
+{
+  "tag": "VISTORIA",
+  "local": "GOIÂNIA",
+  "titulo": "Vistoria de imóvel: o que está em jogo",
+  "patrocinador": "XCO Engenharia",
+  "tema": "claro",
+  "autor": "Engª Pollyana Carvalho",
+  "foto_autor": "assets/autores/pollyana-carvalho.png",
+  "selo": "Palavra do especialista",
+  "especialista": true,
+  "fonte": "Engª civil e perita, especialista em engenharia diagnóstica",
+  "reel": false,
+  "colaboradores": [],
+  "cards": [
+    {
+      "imagem": "especiais/img/pollyana-capa.jpg",
+      "credito_imagem": "Foto: arquivo pessoal",
+      "posicao_imagem": "center 30%",
+      "chamada": "Palavra do especialista",
+      "tam_titulo": 66,
+      "titulo": "Antes de comprar ou receber um imóvel, saiba o que está em jogo",
+      "texto": "A engenheira civil e perita Pollyana Carvalho, especialista em engenharia diagnóstica com mais de 20 anos de mercado, explica quando a vistoria faz diferença."
+    },
+    {
+      "chamada": "Para você",
+      "titulo": "Na compra, na chave e no aluguel",
+      "itens": [
+        "Compra de imóvel novo ou usado",
+        "Entrega e recebimento de chaves",
+        "Locação e devolução do imóvel",
+        "Reforma de apartamento ou casa",
+        "Assistência técnica em processos judiciais"
+      ]
+    },
+    {
+      "chamada": "Para condomínios",
+      "titulo": "O prédio também precisa de check-up",
+      "itens": [
+        "Recebimento das áreas comuns da construtora",
+        "Inspeção predial",
+        "Implantação da gestão de manutenção",
+        "Gerenciamento e fiscalização de obras"
+      ]
+    },
+    {
+      "chamada": "Para construtoras",
+      "titulo": "Proteção antes, durante e depois da obra",
+      "itens": [
+        "Vistoria cautelar de vizinhança",
+        "Medição e acompanhamento da evolução da obra",
+        "Final de obra e entrega de chaves",
+        "Laudos de causa de vícios construtivos"
+      ]
+    },
+    {
+      "chamada": "Sinais de alerta",
+      "titulo": "Fissura, infiltração ou falha? Chame um engenheiro",
+      "texto": "Laudo técnico e perícia mostram a causa do problema e quem é o responsável. Vai investir, receber as chaves ou precisa de um olhar técnico no imóvel? Solicite uma visita técnica.",
+      "itens": [
+        "Investigação de fissuras, infiltrações e anomalias",
+        "Laudos técnicos e perícias judiciais",
+        "Assistência técnica judicial e extrajudicial"
+      ]
+    }
+  ],
+  "legenda": "🔍 Antes de investir em um imóvel, receber uma obra ou decidir uma reforma, você precisa saber o que realmente está em jogo.\n\nNo quadro Palavra do Especialista de hoje, a engenheira civil e perita Pollyana Carvalho, especialista em engenharia diagnóstica com mais de 20 anos de mercado e mestranda na UFG, mostra onde a vistoria faz diferença:\n\n🏠 Para você: compra de imóvel novo ou usado, entrega das chaves, locação e devolução, reforma e assistência técnica judiciária.\n\n🏢 Para condomínios: recebimento das áreas comuns, inspeção predial e implantação da gestão de manutenção.\n\n🏗️ Para construtoras: vistoria cautelar de vizinhança, acompanhamento de obra e laudos que apontam a causa de vícios construtivos.\n\n⚠️ Fissuras, infiltrações e outras falhas também pedem investigação. O laudo técnico mostra a causa do problema e protege quem compra, quem vende e quem constrói.\n\nVai investir, receber as chaves ou precisa de um olhar técnico no imóvel? Solicite uma visita técnica com a XCO Engenharia: bit.ly/Whatsapp-Pollyana\n\nVocê já fez vistoria antes de receber as chaves? Conta nos comentários 👇\n\n➡️ Arraste para o lado.\n\n✍️ Por Engª Pollyana Carvalho\n🤝 Oferecimento: XCO Engenharia\n\n#constroigo #vistoria #engenhariadiagnostica #inspecaopredial #pericia #laudotecnico #entregadechaves #condominio #construcaocivil #goiania #goias"
+}
