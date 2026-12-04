@@ -9,11 +9,12 @@
   "colaboradores": [],
   "cards": [
     {
-      "busca_foto": "building construction concrete structure",
-      "categoria_foto": "buildings",
       "tam_titulo": 70,
       "titulo": "CUB de novembro: R$ 2.866,02 por metro quadrado",
-      "texto": "O custo da construção em Goiás ficou praticamente estável no mês (+0,025%), mas já acumula 6% em 12 meses. Arraste e veja os detalhes."
+      "texto": "O custo da construção em Goiás ficou praticamente estável no mês (+0,025%), mas já acumula 6% em 12 meses. Arraste e veja os detalhes.",
+      "imagem": "especiais/img/cub-capa.png",
+      "credito_imagem": "Arte: Constrói GO · Dados: Sinduscon-GO",
+      "posicao_imagem": "center"
     },
     {
       "imagem": "especiais/img/cub-evolucao.png",
