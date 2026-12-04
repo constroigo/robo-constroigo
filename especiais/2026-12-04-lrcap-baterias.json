@@ -1,0 +1,58 @@
+{
+  "tag": "ENERGIA",
+  "local": "BRASIL",
+  "titulo": "Baterias derrubam o preço do leilão pela metade",
+  "patrocinador": "H2R Energia",
+  "tema": "amarelo",
+  "autor": "Flávio Santana · CEO do Grupo Ener",
+  "foto_autor": "assets/autores/flavio-santana.png",
+  "selo": "Palavra do especialista",
+  "especialista": true,
+  "fonte": "Fonte: CCEE, resultado provisório (04/12/2026)",
+  "reel": false,
+  "colaboradores": ["flaviosantanagrupoener"],
+  "cards": [
+    {
+      "imagem": "especiais/img/lrcap-preco.png",
+      "credito_imagem": "Gráfico: Constrói GO com dados da CCEE",
+      "posicao_imagem": "center",
+      "chamada": "LRCAP 2026 · Armazenamento",
+      "tam_titulo": 70,
+      "titulo": "Baterias derrubam o preço do leilão pela metade",
+      "texto": "O leilão de armazenamento terminou nesta sexta (04/12) com deságio de 53,28% sobre o preço-teto. Análise de Flávio Santana, CEO do Grupo Ener."
+    },
+    {
+      "chamada": "O leilão em números",
+      "titulo": "824 MW e R$ 5,5 bi em investimentos",
+      "itens": [
+        "Preço médio: R$ 738 mil por MW.ano (teto era R$ 1,58 mi)",
+        "824 MW contratados, 1.058 MW instalados",
+        "24 projetos de 13 empresas",
+        "Receita fixa de R$ 668 mi por ano",
+        "Economia estimada de R$ 11,4 bi frente ao teto"
+      ]
+    },
+    {
+      "imagem": "especiais/img/lrcap-ranking.png",
+      "credito_imagem": "Gráfico: Constrói GO com dados da CCEE",
+      "posicao_imagem": "center",
+      "chamada": "Quem levou mais potência",
+      "titulo": "POLI, ALUPAR e EDF no topo",
+      "itens": [
+        "Nordeste ficou com 72% da potência (591 MW)",
+        "Pernambuco teve mais projetos (6)",
+        "Goiás teve 1 projeto contratado"
+      ]
+    },
+    {
+      "chamada": "O que isso significa",
+      "titulo": "Armazenamento chegou para ficar",
+      "texto": "Todos os projetos usam baterias de lítio-ferro-fosfato (LFP), com contratos de 15 anos a partir de 2028. É uma nova frente de obras: subestações, bases, cabeamento e montagem eletromecânica.",
+      "itens": [
+        "Contratos de 15 anos, início em 2028",
+        "Resultado ainda provisório: depende da habilitação pela ANEEL"
+      ]
+    }
+  ],
+  "legenda": "⚡🔋 Baterias derrubam o preço do leilão pela metade.\n\nNo quadro Palavra do Especialista, Flávio Santana, CEO do Grupo Ener (@flaviosantanagrupoener), analisa o LRCAP 2026 de Armazenamento, que terminou nesta sexta (04/12) com deságio de 53,28%.\n\nContra um preço-teto de R$ 1,58 milhão/MW.ano, o preço médio ficou em R$ 738 mil/MW.ano, e o maior lance atendido foi de R$ 774 mil.\n\n📊 Os números:\n• 824 MW de potência contratada\n• 24 projetos de 13 empresas\n• R$ 5,5 bilhões em investimentos\n• Receita fixa de R$ 668 milhões por ano\n• Economia estimada de R$ 11,4 bilhões\n\nTodos os projetos usam baterias LFP, com contratos de 15 anos a partir de 2028. O Nordeste levou 72% da potência, e Pernambuco foi o estado com mais projetos (6). Goiás teve 1 projeto.\n\n🏆 Os maiores vencedores foram POLI (180 MW), ALUPAR (140 MW) e EDF (121 MW).\n\n🏗️ Para a construção, é uma nova frente de obras: subestações, bases, cabeamento e montagem eletromecânica.\n\nO resultado ainda é provisório: depende da habilitação pela ANEEL.\n\n💬 Você acha que o armazenamento vai mudar o setor elétrico? Conta nos comentários 👇\n\n➡️ Arraste para o lado.\n\n✍️ Por Flávio Santana, CEO do Grupo Ener\n📰 Fonte: CCEE (resultado provisório)\n🤝 Oferecimento: H2R Energia\n\n#constroigo #armazenamentodeenergia #baterias #leilaodeenergia #setoreletrico #energia #infraestrutura #goias"
+}
