@@ -74,6 +74,8 @@ PATROCINADORES = [
     {"nome": "Recurso Sustentável", "logo": "assets/patrocinadores/recurso-sustentavel.png", "rodizio": False},
     {"nome": "Celha Pelá", "logo": "assets/patrocinadores/celha-pela.png", "rodizio": False,
      "contato": ["@celhapela · (62) 98124-5267", "pelarquitetura@gmail.com"]},
+    {"nome": "Sinduscon-GO", "logo": "assets/patrocinadores/sinduscon-go.png", "rodizio": False,
+     "contato": ["@sinduscongo · (62) 3095-5162", "sinduscongoias.com.br"]},
     {"nome": "XCO Engenharia", "logo": "assets/patrocinadores/xco-engenharia.png", "rodizio": False,
      "contato": ["@pollyanacarvalho.eng", "Vistorias, laudos e perícias"]},
 ]
