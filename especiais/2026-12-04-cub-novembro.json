@@ -1,0 +1,72 @@
+{
+  "tag": "CUB-GO",
+  "local": "GOIÁS",
+  "titulo": "CUB de novembro: R$ 2.866,02 por m²",
+  "patrocinador": "H2R Engenharia",
+  "tema": "azul",
+  "fonte": "Fonte: Sinduscon-GO, CUB novembro/2026 (NBR 12.721:2006)",
+  "reel": false,
+  "colaboradores": [],
+  "cards": [
+    {
+      "busca_foto": "building construction concrete structure",
+      "categoria_foto": "buildings",
+      "tam_titulo": 70,
+      "titulo": "CUB de novembro: R$ 2.866,02 por metro quadrado",
+      "texto": "O custo da construção em Goiás ficou praticamente estável no mês (+0,025%), mas já acumula 6% em 12 meses. Arraste e veja os detalhes."
+    },
+    {
+      "imagem": "especiais/img/cub-evolucao.png",
+      "credito_imagem": "Gráfico: Constrói GO com dados do Sinduscon-GO",
+      "posicao_imagem": "center",
+      "chamada": "Evolução em 2026",
+      "titulo": "Estável no mês, alto no ano",
+      "itens": [
+        "Novembro: +0,025% no mês",
+        "Acumulado em 2026: +5,58%",
+        "Em 12 meses: +6,00%"
+      ]
+    },
+    {
+      "imagem": "especiais/img/cub-composicao.png",
+      "credito_imagem": "Gráfico: Constrói GO com dados do Sinduscon-GO",
+      "posicao_imagem": "center",
+      "chamada": "Para onde vai cada m²",
+      "titulo": "Mão de obra já passa os materiais",
+      "itens": [
+        "Mão de obra: R$ 1.443,02 (50,3%)",
+        "Materiais: R$ 1.347,12 (47,0%)",
+        "Administração e equipamentos: R$ 75,88"
+      ]
+    },
+    {
+      "imagem": "especiais/img/cub-padroes.png",
+      "credito_imagem": "Gráfico: Constrói GO com dados do Sinduscon-GO",
+      "posicao_imagem": "center",
+      "chamada": "Cada obra, um CUB",
+      "titulo": "De R$ 1.261 a R$ 3.443 por m²",
+      "texto": "O galpão industrial tem o menor custo por m² da tabela. A casa de alto padrão (R-1), o maior."
+    },
+    {
+      "chamada": "Mão de obra · custo médio por hora",
+      "titulo": "Quanto custa a hora na obra",
+      "itens": [
+        "Pedreiro: R$ 14,46/h",
+        "Servente: R$ 9,54/h",
+        "Engenheiro: R$ 77,15/h"
+      ],
+      "texto": "Com a mudança na jornada de trabalho a partir de 16/12, o peso da mão de obra no custo merece atenção nos próximos meses."
+    },
+    {
+      "chamada": "Olhar de quem está no canteiro",
+      "titulo": "Como usar o CUB a seu favor",
+      "itens": [
+        "Use o padrão certo para o seu projeto, não só o R-16A",
+        "Fundações, elevadores, projetos e impostos ficam fora do CUB",
+        "Corrija contratos e propostas pelo índice do mês",
+        "Revise o orçamento de quem tem obra longa em 2027"
+      ]
+    }
+  ],
+  "legenda": "📊 CUB-GO de novembro: R$ 2.866,02 por metro quadrado.\n\nO Sinduscon-GO divulgou o Custo Unitário Básico da Construção de novembro de 2026. O padrão de referência (R-16A) subiu só 0,025% no mês, mas acumula alta de 5,58% no ano e de 6,00% em 12 meses.\n\n🧱 Para onde vai cada metro quadrado:\n• Mão de obra: R$ 1.443,02 (50,3%)\n• Materiais: R$ 1.347,12 (47,0%)\n• Despesas administrativas: R$ 67,78\n• Equipamentos: R$ 8,10\n\n🏗️ O CUB por padrão vai de R$ 1.261,17 no galpão industrial a R$ 3.442,85 na casa de alto padrão (R-1A). Prédio residencial padrão normal (R-8N): R$ 2.251,11.\n\n👷 Custo médio da hora: pedreiro R$ 14,46, servente R$ 9,54 e engenheiro R$ 77,15. Com a mudança na jornada a partir de 16/12, vale acompanhar de perto o peso da mão de obra nos próximos meses.\n\n💡 Olhar de quem está no canteiro: use o padrão certo para o seu projeto e lembre que fundações, elevadores, projetos e impostos ficam fora do CUB. Quem tem obra longa em 2027 deve revisar o orçamento agora.\n\nSalve para consultar no próximo orçamento 📌\n\n➡️ Arraste para o lado.\n\n✍️ Por Higor Siqueira\n📰 Fonte: Sinduscon-GO\n🤝 Oferecimento: H2R Engenharia\n\n#constroigo #cub #cubgoias #custodaconstrucao #orcamento #construcaocivil #engenhariacivil #sinduscongo #goiania #goias"
+}
