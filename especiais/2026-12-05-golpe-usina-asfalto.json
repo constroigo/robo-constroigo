@@ -1,0 +1,54 @@
+{
+  "tag": "ALERTA",
+  "local": "GOIÁS",
+  "titulo": "Golpe com usina de asfalto: como funcionava",
+  "patrocinador": "H2R Engenharia",
+  "tema": "vermelho",
+  "fonte": "Fontes: Polícia Civil de Goiás (PCGO) e Metrópoles",
+  "reel": false,
+  "colaboradores": [],
+  "cards": [
+    {
+      "imagem": "especiais/img/golpe-usina-capa.png",
+      "credito_imagem": "Arte: Constrói GO",
+      "posicao_imagem": "center",
+      "chamada": "Alerta para o setor",
+      "tam_titulo": 66,
+      "titulo": "Polícia prende suspeito de golpe com usina de asfalto em Goiás",
+      "texto": "Investidores e empresas relatam ter entregado dinheiro, veículos e insumos em parcerias que nunca se concretizaram. A soma declarada chega a R$ 4,4 milhões."
+    },
+    {
+      "chamada": "Segundo as denúncias",
+      "titulo": "Como o golpe funcionava",
+      "itens": [
+        "Proposta de compra conjunta ou de 50% de uma usina móvel de asfalto",
+        "Pedidos para pagar fornecedores de outra usina, em Goianira",
+        "Justificativa: a Prefeitura de Goiânia ainda não teria pago as notas",
+        "Aportes extras para insumos, sem sociedade formalizada"
+      ]
+    },
+    {
+      "chamada": "Os valores relatados",
+      "titulo": "R$ 4,4 milhões em jogo",
+      "itens": [
+        "Mais de R$ 812 mil em 8 transferências a fornecedores",
+        "R$ 500 mil + R$ 120 mil de outro investidor",
+        "5 veículos (3 BMW, 1 Porsche, 1 Corolla): R$ 2,1 mi",
+        "Uma empresa relata R$ 507 mil em dívidas protestadas"
+      ],
+      "texto": "O prejuízo líquido ainda está em apuração pela polícia."
+    },
+    {
+      "chamada": "Olhar de quem está no canteiro",
+      "titulo": "Como se proteger",
+      "itens": [
+        "Sociedade só com contrato registrado e advogado",
+        "Confira pagamentos da prefeitura no portal da transparência",
+        "Nunca pague fornecedor de terceiros sem contrato",
+        "Não entregue veículos sem documento formal",
+        "Desconfie de pressa e de \"se parar, perde tudo\""
+      ]
+    }
+  ],
+  "legenda": "🚨 ALERTA para o setor: polícia prende suspeito de golpe envolvendo usina de asfalto em Goiás.\n\nSegundo a Polícia Civil de Goiás (PCGO), um homem foi preso após ser denunciado por várias pessoas por supostamente aplicar golpes em negociações com usinas de asfalto. A soma declarada pelas vítimas chega a R$ 4,4 milhões, e o prejuízo líquido ainda está em apuração.\n\n🔎 Como funcionava, segundo as denúncias:\n• Ele propunha a compra conjunta, ou 50% de participação, em uma usina móvel de asfalto\n• Depois pedia que o investidor pagasse fornecedores de outra usina, em Goianira, alegando que a Prefeitura de Goiânia ainda não tinha quitado as notas\n• Uma vítima fez 8 transferências que somam mais de R$ 812 mil, mas encontrou no portal do município registros de pagamentos à empresa\n• Quatro empresas cederam cinco veículos (três BMW, um Porsche e um Corolla, R$ 2,1 milhões) para uma parceria que nunca foi formalizada\n\nA PCGO divulgou a foto do suspeito para que outras possíveis vítimas possam identificá-lo.\n\n🛡️ Como se proteger:\n• Sociedade só com contrato registrado e acompanhamento jurídico\n• Confira pagamentos públicos no portal da transparência\n• Nunca pague fornecedor de terceiros sem contrato\n• Não entregue veículos ou bens sem documento formal\n• Desconfie de pressa e da ameaça de \"se parar, você perde tudo\"\n\nCompartilhe com quem trabalha com pavimentação e máquinas 👷\n\n➡️ Arraste para o lado.\n\n✍️ Por Higor Siqueira\n📰 Fontes: PCGO e Metrópoles (coluna Mirelle Pinheiro)\n🤝 Oferecimento: H2R Engenharia\n\n#constroigo #alerta #golpe #usinadeasfalto #pavimentacao #construcaocivil #goiania #goias"
+}
