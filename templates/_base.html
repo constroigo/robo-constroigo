@@ -82,7 +82,7 @@
       <div class="logo">{{ blocos(64) }}<span class="nome">constrói</span><span class="go">GO</span></div>
       <div class="credito">
         <div>
-          {% if autor %}{% if autor %}<div class="autor">Por {{ autor }}</div>{% endif %}{% endif %}
+          {% if autor %}<div class="autor">Por {{ autor }}</div>{% endif %}
           {% if fonte %}<div class="fonte">{{ fonte }}</div>{% endif %}
         </div>
         {% if foto_uri %}<img src="{{ foto_uri }}" alt="" style="width: 76px; height: 76px; border-radius: 50%; border: 3px solid {{ e.destaque if e.nome_tema != 'amarelo' else '#FFFFFF' }}; object-fit: cover">{% endif %}
