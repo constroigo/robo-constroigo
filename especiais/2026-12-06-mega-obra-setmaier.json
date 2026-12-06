@@ -1,0 +1,57 @@
+{
+  "tag": "ALTO PADRÃO",
+  "local": "GOIÂNIA",
+  "titulo": "A maior obra residencial dos Alphavilles de Goiânia",
+  "patrocinador": "Setmaier Engenharia",
+  "tema": "preto",
+  "fonte": "Fontes: Setmaier Engenharia e SAOTA",
+  "reel": false,
+  "colaboradores": ["setmaierengenharia"],
+  "cards": [
+    {
+      "imagem": "especiais/img/mega-obra-fachada.jpg",
+      "credito_imagem": "Imagem: divulgação Setmaier Engenharia",
+      "posicao_imagem": "center 35%",
+      "chamada": "Mega Obra Setmaier",
+      "tam_titulo": 64,
+      "titulo": "A maior obra residencial dos Alphavilles de Goiânia",
+      "texto": "Uma residência de 3.300 m², com arquitetura assinada por um escritório da África do Sul e execução da goiana Setmaier Engenharia."
+    },
+    {
+      "imagem": "especiais/img/mega-obra-piscina.jpg",
+      "credito_imagem": "Imagem: divulgação Setmaier Engenharia",
+      "posicao_imagem": "center 50%",
+      "chamada": "Arquitetura internacional",
+      "titulo": "Projeto do escritório SAOTA, da Cidade do Cabo",
+      "texto": "O SAOTA é um dos escritórios de residências de luxo mais conhecidos do mundo, com a maior parte dos clientes fora da África do Sul.",
+      "itens": [
+        "Sede na Cidade do Cabo e escritório em Durban",
+        "Casas e residências em Miami, Dubai, Moscou e Sydney",
+        "Agora, também em Goiânia"
+      ]
+    },
+    {
+      "imagem": "especiais/img/mega-obra-lounge.jpg",
+      "credito_imagem": "Imagem: divulgação Setmaier Engenharia",
+      "posicao_imagem": "center 50%",
+      "chamada": "Da compatibilização à entrega",
+      "titulo": "Setmaier lidera a execução",
+      "itens": [
+        "3.300 m² de área construída",
+        "Compatibilização dos projetos até a entrega",
+        "Projetistas, consultores, fornecedores e equipe de campo no mesmo time"
+      ]
+    },
+    {
+      "chamada": "Olhar de quem está no canteiro",
+      "titulo": "Projeto de fora, execução goiana",
+      "texto": "Uma obra desse porte mostra que Goiânia já entrou no mapa da arquitetura internacional. E que a engenharia goiana está pronta para executar projetos desse nível, com o rigor que eles exigem.",
+      "itens": [
+        "Compatibilizar projetos é o que evita retrabalho",
+        "Equipe multidisciplinar desde o início",
+        "Qualidade se constrói no detalhe"
+      ]
+    }
+  ],
+  "legenda": "🏡 A maior obra residencial dos Alphavilles de Goiânia!\n\nSão 3.300 m² de residência, com projeto de arquitetura do escritório sul-africano SAOTA e execução da Setmaier Engenharia, da compatibilização dos projetos até a entrega.\n\n🌍 Quem é o SAOTA: escritório sediado na Cidade do Cabo, na África do Sul, conhecido por residências de alto padrão no mundo todo, como Miami, Dubai, Moscou e Sydney. A maior parte dos clientes é internacional. Agora, Goiânia entra nessa lista.\n\n🏗️ A Mega Obra reúne projetistas, consultores, fornecedores e profissionais de campo, com a Setmaier à frente da execução, ao lado de parceiros como DIM, Costaveras Arquitetura e JP Prime Engenharia.\n\n💡 Olhar de quem está no canteiro: projeto internacional pede execução no mesmo nível. Compatibilizar tudo antes de construir é o que garante qualidade e evita retrabalho numa obra desse porte.\n\nParabéns, @setmaierengenharia, e a toda a equipe envolvida!\n\nVocê já viu uma obra residencial desse tamanho? Conta nos comentários 👇\n\n➡️ Arraste para o lado.\n\n✍️ Por Higor Siqueira\n📸 Imagens: divulgação Setmaier Engenharia\n🤝 Oferecimento: Setmaier Engenharia\n\n#constroigo #setmaier #saota #altopadrao #arquitetura #alphaville #goiania #goias #construcaocivil #engenharia"
+}
