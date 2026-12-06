@@ -1,12 +1,14 @@
 {
   "tag": "PRÊMIO",
   "local": "GOIÂNIA",
-  "titulo": "Grupo Vallur leva três troféus no Top Imobiliário 2026",
+  "titulo": "Grupo Virta ganha 3 prêmios na estreia no Top Imobiliário",
   "patrocinador": "Histórias Helvécia",
   "tema": "claro",
   "fonte": "Fontes: Iury Romano e Top Imobiliário 2026 (Secovi Goiás)",
   "reel": false,
-  "colaboradores": ["iuryromano"],
+  "colaboradores": [
+    "iuryromano"
+  ],
   "cards": [
     {
       "imagem": "especiais/img/top-imob-iury.jpg",
@@ -14,8 +16,8 @@
       "posicao_imagem": "center 30%",
       "chamada": "Top Imobiliário 2026",
       "tam_titulo": 66,
-      "titulo": "Jovem grupo goiano conquista três troféus no Top Imobiliário",
-      "texto": "Com 12 anos de estrada, o grupo do empresário Iury Romano levou três prêmios em uma das principais premiações do mercado imobiliário goiano."
+      "titulo": "Grupo Virta ganha 3 prêmios na sua estreia no Top Imobiliário",
+      "texto": "Logo na primeira participação, o grupo do empresário Iury Romano levou três troféus em uma das principais premiações do mercado imobiliário goiano."
     },
     {
       "imagem": "especiais/img/top-imob-nativ.jpg",
@@ -49,5 +51,5 @@
       ]
     }
   ],
-  "legenda": "🏆 Três troféus para um jovem grupo goiano no Top Imobiliário 2026!\n\nO empresário Iury Romano comemorou a conquista em uma das principais premiações do mercado imobiliário de Goiás, depois de 12 anos construindo empresas. \"Uma noite que ficará marcada na nossa história!\", escreveu.\n\n🏢 VIRTA Incorporadora e CASTEL Incorporadora, com o NATIV Parque Areião:\n• Excelência em Arquitetura, lançamento vertical\n• Experiência de Lazer e Convivência, lançamento vertical\n\n🌳 PRESERVE Urbanismo, com o Reserva dos Ipês:\n• Experiência de Lazer e Convivência, lançamento horizontal aberto\n\n💡 Olhar de quem está no canteiro: os prêmios mostram para onde o mercado goiano está olhando. Arquitetura bem pensada e lazer que gera convivência deixaram de ser detalhe e viraram argumento de venda.\n\nParabéns, @iuryromano, e a toda a equipe da VIRTA, da CASTEL e da PRESERVE! Goiás segue mostrando a força da sua incorporação.\n\nQual empreendimento goiano você acha que merecia um prêmio? Conta nos comentários 👇\n\n➡️ Arraste para o lado.\n\n✍️ Por Higor Siqueira\n📸 Fotos: reprodução / Instagram\n🤝 Oferecimento: Histórias Helvécia\n\n#constroigo #topimobiliario2026 #mercadoimobiliario #incorporacao #arquitetura #lancamento #goiania #goias #construcaocivil"
+  "legenda": "🏆 Grupo Virta ganha 3 prêmios na sua estreia no Top Imobiliário 2026!\n\nLogo na primeira participação, o empresário Iury Romano comemorou a conquista em uma das principais premiações do mercado imobiliário de Goiás, depois de 12 anos construindo empresas. \"Uma noite que ficará marcada na nossa história!\", escreveu.\n\n🏢 VIRTA Incorporadora e CASTEL Incorporadora, com o NATIV Parque Areião:\n• Excelência em Arquitetura, lançamento vertical\n• Experiência de Lazer e Convivência, lançamento vertical\n\n🌳 PRESERVE Urbanismo, com o Reserva dos Ipês:\n• Experiência de Lazer e Convivência, lançamento horizontal aberto\n\n💡 Olhar de quem está no canteiro: os prêmios mostram para onde o mercado goiano está olhando. Arquitetura bem pensada e lazer que gera convivência deixaram de ser detalhe e viraram argumento de venda.\n\nParabéns, @iuryromano, e a toda a equipe da VIRTA, da CASTEL e da PRESERVE! Goiás segue mostrando a força da sua incorporação.\n\nQual empreendimento goiano você acha que merecia um prêmio? Conta nos comentários 👇\n\n➡️ Arraste para o lado.\n\n✍️ Por Higor Siqueira\n📸 Fotos: reprodução / Instagram\n🤝 Oferecimento: Histórias Helvécia\n\n#constroigo #topimobiliario2026 #mercadoimobiliario #incorporacao #arquitetura #lancamento #goiania #goias #construcaocivil"
 }
