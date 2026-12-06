@@ -32,7 +32,7 @@
     {
       "imagem": "especiais/img/luiz-codego-mesa2.jpg",
       "credito_imagem": "Foto: Jornal Opção",
-      "posicao_imagem": "center 30%",
+      "posicao_imagem": "center 5%",
       "chamada": "O que vem por aí",
       "titulo": "Fármacos, mineração e terras raras",
       "itens": [
@@ -45,13 +45,13 @@
     {
       "chamada": "Por que a indústria importa",
       "titulo": "Cada indústria que chega puxa uma cadeia inteira",
-      "texto": "Uma indústria não começa no dia da inauguração. Antes dela vem a construção, e depois dela vem um mundo de serviços.",
+      "texto": "Antes da fábrica vem a construção. Depois dela, um mundo de serviços.",
       "itens": [
-        "1. Infraestrutura do distrito: terraplenagem, drenagem, pavimentação, água, esgoto e energia",
+        "1. Infraestrutura do distrito: terraplenagem, drenagem, pavimentação e redes",
         "2. Obra industrial: fundações, estruturas, galpões e instalações",
-        "3. Operação: empregos, logística, manutenção, comércio e serviços",
-        "Resultado: renda, arrecadação e desenvolvimento para o Estado"
-      ]
+        "3. Operação: empregos, logística, manutenção e serviços"
+      ],
+      "tam_titulo": 58
     },
     {
       "imagem": "especiais/img/h2r-galpao-aereo.jpg",
