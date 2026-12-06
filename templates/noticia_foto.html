@@ -87,7 +87,7 @@
         </div>
         <div class="credito">
           <div>
-            <div class="autor">Por {{ autor }}</div>
+            {% if autor %}<div class="autor">Por {{ autor }}</div>{% endif %}
             {% if fonte %}<div class="fonte">{{ fonte }}</div>{% endif %}
           </div>
           {% if foto_uri %}<img src="{{ foto_uri }}" alt="" style="width: 68px; height: 68px; border-radius: 50%; border: 3px solid {{ e.destaque if e.nome_tema != 'amarelo' else '#FFFFFF' }}; object-fit: cover">{% endif %}
