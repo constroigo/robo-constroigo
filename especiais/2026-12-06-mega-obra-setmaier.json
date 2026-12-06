@@ -1,21 +1,23 @@
 {
   "tag": "ALTO PADRÃO",
   "local": "GOIÂNIA",
-  "titulo": "A maior obra residencial dos Alphavilles de Goiânia",
+  "titulo": "A maior obra residencial em condomínios de Goiânia e região",
   "patrocinador": "Setmaier Engenharia",
   "tema": "preto",
   "fonte": "Fontes: Setmaier Engenharia e SAOTA",
   "reel": false,
-  "colaboradores": ["setmaierengenharia"],
+  "colaboradores": [
+    "setmaierengenharia"
+  ],
   "cards": [
     {
       "imagem": "especiais/img/mega-obra-fachada.jpg",
       "credito_imagem": "Imagem: divulgação Setmaier Engenharia",
       "posicao_imagem": "center 35%",
       "chamada": "Mega Obra Setmaier",
-      "tam_titulo": 64,
-      "titulo": "A maior obra residencial dos Alphavilles de Goiânia",
-      "texto": "Uma residência de 3.300 m², com arquitetura assinada por um escritório da África do Sul e execução da goiana Setmaier Engenharia."
+      "tam_titulo": 60,
+      "titulo": "A maior obra residencial em condomínios de Goiânia e região",
+      "texto": "Segundo Rafael Setmaier, nenhuma casa em condomínio de Goiânia e região chegou a esse porte: são mais de 3.000 m² em uma única residência."
     },
     {
       "imagem": "especiais/img/mega-obra-piscina.jpg",
@@ -37,21 +39,23 @@
       "chamada": "Da compatibilização à entrega",
       "titulo": "Setmaier lidera a execução",
       "itens": [
-        "3.300 m² de área construída",
+        "3.300 m² em uma única residência",
         "Compatibilização dos projetos até a entrega",
         "Projetistas, consultores, fornecedores e equipe de campo no mesmo time"
       ]
     },
     {
-      "chamada": "Olhar de quem está no canteiro",
-      "titulo": "Projeto de fora, execução goiana",
-      "texto": "Uma obra desse porte mostra que Goiânia já entrou no mapa da arquitetura internacional. E que a engenharia goiana está pronta para executar projetos desse nível, com o rigor que eles exigem.",
+      "chamada": "Projeto de fora, execução goiana",
+      "titulo": "O time por trás da Mega Obra",
+      "texto": "Arquitetura internacional com um time de Goiânia fazendo acontecer no canteiro.",
       "itens": [
-        "Compatibilizar projetos é o que evita retrabalho",
-        "Equipe multidisciplinar desde o início",
-        "Qualidade se constrói no detalhe"
+        "SAOTA (África do Sul): projeto de arquitetura",
+        "Setmaier Engenharia: execução, da compatibilização à entrega",
+        "DIM: coordenação",
+        "JP Prime Engenharia: gerenciamento de obras",
+        "Costaveras Arquitetura"
       ]
     }
   ],
-  "legenda": "🏡 A maior obra residencial dos Alphavilles de Goiânia!\n\nSão 3.300 m² de residência, com projeto de arquitetura do escritório sul-africano SAOTA e execução da Setmaier Engenharia, da compatibilização dos projetos até a entrega.\n\n🌍 Quem é o SAOTA: escritório sediado na Cidade do Cabo, na África do Sul, conhecido por residências de alto padrão no mundo todo, como Miami, Dubai, Moscou e Sydney. A maior parte dos clientes é internacional. Agora, Goiânia entra nessa lista.\n\n🏗️ A Mega Obra reúne projetistas, consultores, fornecedores e profissionais de campo, com a Setmaier à frente da execução, ao lado de parceiros como DIM, Costaveras Arquitetura e JP Prime Engenharia.\n\n💡 Olhar de quem está no canteiro: projeto internacional pede execução no mesmo nível. Compatibilizar tudo antes de construir é o que garante qualidade e evita retrabalho numa obra desse porte.\n\nParabéns, @setmaierengenharia, e a toda a equipe envolvida!\n\nVocê já viu uma obra residencial desse tamanho? Conta nos comentários 👇\n\n➡️ Arraste para o lado.\n\n✍️ Por Higor Siqueira\n📸 Imagens: divulgação Setmaier Engenharia\n🤝 Oferecimento: Setmaier Engenharia\n\n#constroigo #setmaier #saota #altopadrao #arquitetura #alphaville #goiania #goias #construcaocivil #engenharia"
+  "legenda": "🏡 A maior obra residencial em condomínios de Goiânia e região!\n\nSegundo Rafael Setmaier, nenhuma casa em condomínio de Goiânia e região chegou a esse porte: são 3.300 m² em uma única residência, executada pela Setmaier Engenharia, da compatibilização dos projetos até a entrega.\n\n🌍 A arquitetura vem da África do Sul: o projeto é do SAOTA, escritório sediado na Cidade do Cabo e conhecido por residências de alto padrão no mundo todo, como Miami, Dubai, Moscou e Sydney. A maior parte dos clientes é internacional. Agora, Goiânia entra nessa lista.\n\n🏗️ Projeto de fora, execução goiana. O time da Mega Obra:\n• SAOTA: projeto de arquitetura\n• Setmaier Engenharia: execução\n• DIM: coordenação\n• JP Prime Engenharia: gerenciamento de obras\n• Costaveras Arquitetura\n\n💡 Olhar de quem está no canteiro: projeto internacional pede execução no mesmo nível. Compatibilizar tudo antes de construir é o que garante qualidade e evita retrabalho numa obra desse tamanho. E Goiânia mostra que tem time para isso.\n\nParabéns, @setmaierengenharia, e a toda a equipe envolvida!\n\nVocê já viu uma casa com mais de 3.000 m²? Conta nos comentários 👇\n\n➡️ Arraste para o lado.\n\n✍️ Por Higor Siqueira\n📸 Imagens: divulgação Setmaier Engenharia\n🤝 Oferecimento: Setmaier Engenharia\n\n#constroigo #setmaier #saota #altopadrao #arquitetura #condominio #goiania #goias #construcaocivil #engenharia"
 }
