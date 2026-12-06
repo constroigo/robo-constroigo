@@ -27,15 +27,17 @@ def main() -> None:
     nome = dados.get("patrocinador")
     patrocinador = next((p for p in PATROCINADORES if p["nome"] == nome), None) if nome else None
     patrocinador = patrocinador or escolher_patrocinador(agora, "especial", dados.get("tag", ""))
+    if dados.get("sem_patrocinador"):
+        patrocinador = None
     estilo = proximo_estilo(dados.get("layout"), dados.get("tema"))
 
     cards = dados.get("cards") or [dados]
     for i, card in enumerate(cards, start=1):
         base = {**dados, **card}
         contexto = {k: base.get(k) for k in ("tag", "chamada", "titulo", "mostrar_marca", "texto", "itens", "local",
-                                              "autor", "foto_autor", "selo", "especialista")}
+                                              "autor", "foto_autor", "selo", "especialista", "anonimo")}
         contexto["fonte"] = base.get("fonte") or base.get("sub")
-        contexto["patrocinador"] = _logo(patrocinador)
+        contexto["patrocinador"] = _logo(patrocinador) if patrocinador else None
         destino = pasta / ("post.jpg" if len(cards) == 1 else f"post-{i}.jpg")
         if base.get("imagem_url") and not card.get("imagem"):
             import requests

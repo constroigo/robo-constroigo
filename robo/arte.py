@@ -51,8 +51,10 @@ def _logo(patrocinador: dict | None) -> dict | None:
 
 def renderizar(template: str, contexto: dict, estilo: dict, destino: Path) -> Path:
     contexto = dict(contexto)
-    autor = contexto.pop("autor", None) or AUTOR
-    foto = Path(contexto.pop("foto_autor", None) or FOTO)
+    anonimo = contexto.pop("anonimo", False)
+    autor = "" if anonimo else (contexto.pop("autor", None) or AUTOR)
+    foto = Path("/nao-existe") if anonimo else Path(contexto.pop("foto_autor", None) or FOTO)
+    contexto.pop("autor", None); contexto.pop("foto_autor", None)
     html = _env.get_template(template).render(
         e=estilo,
         autor=autor,
