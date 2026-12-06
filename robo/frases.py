@@ -62,11 +62,22 @@ def do_dia(turno: int) -> tuple[dict, int]:
     return frases[i], i
 
 
-if __name__ == "__main__":  # python -m robo.frases <turno>  → gera e publica o story
-    turno = int(sys.argv[1]) if len(sys.argv) > 1 else 0
-    item, i = do_dia(turno)
-    hoje = datetime.now(timezone(timedelta(hours=-3))).strftime("%Y-%m-%d")
-    destino = Path(f"posts/stories/{hoje}-{turno}.jpg")
+PONTEIRO = Path("data/frases-ponteiro")
+
+
+def proxima() -> tuple[dict, int]:
+    """Próxima frase da fila (não repete até acabar a lista). Frases do Higor têm a vez quando chegam."""
+    frases = json.loads(LISTA.read_text(encoding="utf-8"))
+    i = int(PONTEIRO.read_text().strip()) if PONTEIRO.exists() else 0
+    i %= len(frases)
+    PONTEIRO.write_text(str(i + 1))
+    return frases[i], i
+
+
+if __name__ == "__main__":  # python -m robo.frases [turno]  → gera a arte da próxima frase
+    item, i = proxima()
+    agora = datetime.now(timezone(timedelta(hours=-3)))
+    destino = Path(f"posts/stories/{agora:%Y-%m-%d-%H%M%S}-{i}.jpg")
     gerar(item, destino, seed=i)
     print(f"arquivo={destino}")
     with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a") as f:
