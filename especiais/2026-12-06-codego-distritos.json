@@ -1,0 +1,53 @@
+{
+  "tag": "INDÚSTRIA",
+  "local": "GOIÁS",
+  "titulo": "Codego: tem mais empresa querendo investir do que área disponível",
+  "patrocinador": "H2R Engenharia",
+  "tema": "amarelo",
+  "fonte": "Fonte: entrevista ao Jornal Opção",
+  "reel": false,
+  "colaboradores": [],
+  "cards": [
+    {
+      "imagem": "especiais/img/h2r-galpao-aereo.jpg",
+      "credito_imagem": "Imagem ilustrativa: obra industrial da H2R Engenharia",
+      "posicao_imagem": "center 50%",
+      "chamada": "Entrevista ao Jornal Opção",
+      "tam_titulo": 60,
+      "titulo": "Tem mais empresa querendo investir do que área disponível",
+      "texto": "Presidente da Codego, Luiz Antônio Oliveira Rosa diz que alguns dos 27 distritos agroindustriais de Goiás já não têm espaço para tanta procura."
+    },
+    {
+      "chamada": "Aparecida de Goiânia",
+      "titulo": "Dianot pode receber R$ 1 bilhão",
+      "texto": "Segundo o presidente da Codego, o Distrito Agroindustrial de Aparecida tem potencial para receber investimentos em infraestrutura e gerar empregos em grande escala.",
+      "itens": [
+        "R$ 1 bilhão em infraestrutura (potencial)",
+        "20 mil empregos diretos",
+        "Parceria com as prefeituras como trunfo, como no Daia"
+      ]
+    },
+    {
+      "chamada": "O que vem por aí",
+      "titulo": "Fármacos, mineração e terras raras",
+      "itens": [
+        "Grupo farmacêutico de alta tecnologia a caminho do Daia, em Anápolis",
+        "Contrato ainda em sigilo no setor de mineração",
+        "Defesa do beneficiamento de terras raras em Goiás",
+        "Bases industriais até em cidades turísticas, como Caldas Novas",
+        "Estratégia para Goiás seguir competitivo após o fim dos incentivos fiscais"
+      ]
+    },
+    {
+      "chamada": "Olhar de quem está no canteiro",
+      "titulo": "Demanda industrial vira obra",
+      "texto": "Quando falta área nos distritos, a conta chega rápido na construção: novos loteamentos industriais, terraplenagem, drenagem, pavimentação e galpões. Quem estiver preparado para executar com prazo e qualidade sai na frente.",
+      "itens": [
+        "Infraestrutura antes da indústria chegar",
+        "Galpões industriais e logísticos em alta",
+        "Prazo de obra virou fator de atração de investimento"
+      ]
+    }
+  ],
+  "legenda": "🏭 Tem mais empresa querendo investir em Goiás do que área disponível!\n\nEm entrevista ao @jornalopcao, o presidente da Codego (Companhia de Desenvolvimento Econômico de Goiás), Luiz Antônio Oliveira Rosa, contou que alguns dos 27 distritos agroindustriais do Estado já não dão conta da procura.\n\n📍 Dianot, em Aparecida de Goiânia: potencial para receber R$ 1 bilhão em investimentos em infraestrutura e gerar 20 mil empregos diretos, segundo ele.\n\n🔎 O que mais vem por aí:\n• Um grupo farmacêutico de alta tecnologia a caminho do Daia, em Anápolis\n• Um contrato ainda em sigilo no setor de mineração\n• A defesa do beneficiamento de terras raras em Goiás\n• Estratégias para manter Goiás competitivo depois do fim dos incentivos fiscais\n\nPara ele, o caminho é estender \"um tapete dourado para o empresário\" que quer investir no Estado.\n\n💡 Olhar de quem está no canteiro: demanda industrial vira obra. Novos distritos pedem terraplenagem, drenagem, pavimentação e galpões. E, na disputa por investimento, prazo de obra conta tanto quanto incentivo.\n\nVocê acha que Goiás está preparado para receber essa onda industrial? Conta nos comentários 👇\n\n➡️ Arraste para o lado.\n\n✍️ Por Higor Siqueira\n📰 Fonte: entrevista ao Jornal Opção (@jornalopcao)\n📸 Imagem ilustrativa: obra industrial da H2R Engenharia\n🤝 Oferecimento: H2R Engenharia\n\n#constroigo #codego #industria #distritoindustrial #daia #dianot #aparecidadegoiania #anapolis #galpao #infraestrutura #goias #construcaocivil"
+}
