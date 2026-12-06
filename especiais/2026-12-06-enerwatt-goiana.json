@@ -1,0 +1,60 @@
+{
+  "tag": "ENERGIA",
+  "local": "GOIÂNIA",
+  "titulo": "Goiana EnerWatt é a maior vencedora do leilão de baterias",
+  "patrocinador": "H2R Energia",
+  "tema": "amarelo",
+  "fonte": "Fontes: ABSAE, NewCharge, Exame, NeoFeed, Agência iNFRA, Tribuna do Planalto e pv magazine",
+  "reel": false,
+  "colaboradores": [],
+  "cards": [
+    {
+      "imagem": "especiais/img/enerwatt-capa.png",
+      "credito_imagem": "Arte: Constrói GO",
+      "posicao_imagem": "center",
+      "chamada": "Orgulho goiano",
+      "tam_titulo": 66,
+      "titulo": "Empresa de Goiânia é a maior vencedora do 1º leilão de baterias do Brasil",
+      "texto": "A EnerWatt, por meio da Bessin, superou EDF, Engie e Neoenergia e contratou 540 MW em 18 projetos."
+    },
+    {
+      "imagem": "especiais/img/enerwatt-ranking.png",
+      "credito_imagem": "Gráfico: Constrói GO",
+      "posicao_imagem": "center",
+      "chamada": "Ranking dos leilões de 2 e 4/12",
+      "titulo": "À frente das gigantes do setor",
+      "itens": [
+        "540 MW, cerca de 18% de tudo o que foi contratado",
+        "18 projetos: 9 em Irecê (BA) e 9 em Araçuaí (MG)",
+        "Investimento previsto de cerca de R$ 3 bilhões até 2028"
+      ]
+    },
+    {
+      "chamada": "Quem é a EnerWatt",
+      "titulo": "20 anos de engenharia goiana",
+      "itens": [
+        "Fundada em 2006, em Goiânia, com projetos e consultoria energética",
+        "Cerca de 800 colaboradores",
+        "Faturamento na faixa de R$ 300 milhões por ano",
+        "Atua em geração distribuída e serviços de energia",
+        "Estreante em leilões do setor elétrico"
+      ]
+    },
+    {
+      "chamada": "O mercado que nasceu",
+      "titulo": "R$ 20,4 bilhões em baterias",
+      "itens": [
+        "93 projetos e quase 3 GW contratados nos dois leilões",
+        "20 grupos vencedores",
+        "Contratos de 15 anos, com operação a partir de 2028",
+        "Objetivo: guardar a energia solar e eólica que hoje é desperdiçada"
+      ]
+    },
+    {
+      "chamada": "Olhar de quem está no canteiro",
+      "titulo": "Goiás exporta engenharia",
+      "texto": "Ver uma empresa goiana liderar um mercado novo, à frente de multinacionais, mostra a força da nossa engenharia. E cada um desses projetos é obra: terraplenagem, bases, subestações e montagem eletromecânica. Parabéns à EnerWatt!"
+    }
+  ],
+  "legenda": "⚡🔋 Orgulho goiano: a maior vencedora do primeiro leilão de baterias do Brasil é de Goiânia!\n\nA EnerWatt, por meio da Bessin, contratou 540 MW em 18 projetos no leilão de 2 de dezembro, à frente de gigantes como Engie, EDF e Neoenergia. Foi cerca de 18% de toda a potência contratada nos dois leilões da semana.\n\n📍 Os projetos ficam em Irecê (BA) e Araçuaí (MG), com investimento previsto de cerca de R$ 3 bilhões até 2028.\n\n🏢 Quem é a EnerWatt:\n• Fundada em 2006, em Goiânia, começou com projetos e consultoria energética\n• Cerca de 800 colaboradores e faturamento na faixa de R$ 300 milhões por ano, segundo o sócio-fundador Renato Campos à Folha de S.Paulo\n• Atua em geração distribuída e serviços de energia, e estreou agora em leilões do setor elétrico\n\n🔋 O mercado que nasceu: os dois leilões contrataram 93 projetos, quase 3 GW e R$ 20,4 bilhões em investimentos, com contratos de 15 anos. As baterias vão guardar a energia solar e eólica que hoje é desperdiçada nos horários de sobra.\n\n🏗️ E cada projeto desses é obra: terraplenagem, bases, subestações e montagem eletromecânica.\n\nParabéns à EnerWatt! Goiás mostrando a força da sua engenharia 👏\n\nVocê conhecia a EnerWatt? Conta nos comentários 👇\n\n➡️ Arraste para o lado.\n\n✍️ Por Higor Siqueira\n📰 Fontes: ABSAE, NewCharge, Exame, NeoFeed, Agência iNFRA, Tribuna do Planalto e pv magazine\n🤝 Oferecimento: H2R Energia\n\n#constroigo #enerwatt #leilaodebaterias #armazenamentodeenergia #energia #setoreletrico #goiania #goias #engenharia"
+}
