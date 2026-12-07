@@ -6,6 +6,7 @@ opcionalmente, patrocinador (nome), tema (marinho|claro|amarelo|azul) e layout
 (classico|caixa|barra).
 """
 
+from .config import limpar_hashtags
 import json
 import sys
 from datetime import datetime
@@ -82,7 +83,7 @@ def main() -> None:
     post = {
         "categoria": dados.get("tag", "ESPECIAL"),
         "manchete": dados.get("titulo") or dados.get("chamada") or "Post especial",
-        "legenda_final": dados["legenda"],
+        "legenda_final": limpar_hashtags(dados["legenda"]),
         "horario": "especial",
         "alertas": [],
         "colaboradores": dados.get("colaboradores", []),

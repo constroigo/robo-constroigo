@@ -7,7 +7,7 @@ import time
 
 import requests
 
-from .config import AUTOR, HASHTAGS_FIXAS
+from .config import AUTOR, HASHTAGS_FIXAS, MAX_HASHTAGS
 
 # Modelos tentados em ordem (a variável GEMINI_MODEL, se existir, vem primeiro).
 MODELOS = [m for m in [os.environ.get("GEMINI_MODEL", "").strip(), "gemini-3.8-flash", "gemini-flash-latest", "gemini-flash-lite-latest"] if m]
@@ -202,7 +202,7 @@ def escrever_post(noticias: list[dict], tema: str) -> dict:
         if t.lower() not in vistas:
             vistas.add(t.lower())
             todas.append(t)
-    todas = todas[:10]
+    todas = todas[:MAX_HASHTAGS]
     post["legenda_final"] = (
         f"{post['legenda'].strip()}\n\n"
         f"✍️ Por {AUTOR}\n"

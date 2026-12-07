@@ -98,7 +98,7 @@ PATROCINADOR_POR_CATEGORIA = {
     "LEGISLAÇÃO": "Celha Pelá",
 }
 
-HASHTAGS_FIXAS = ["#constroigo", "#construcaocivil", "#goias", "#goiania", "#engenharia"]
+HASHTAGS_FIXAS = ["#construcaocivil", "#goias", "#goiania", "#engenharia"]
 
 # Só considera notícias publicadas nas últimas X horas.
 JANELA_HORAS = 48
@@ -130,3 +130,20 @@ TEMA_POR_CATEGORIA = {
 }
 TERMOS_ALERTA = ["alerta", "atenção", "prazo final", "último prazo", "multa", "despenca", "desaba",
                  "interdição", "interditad", "colapso", "risco de"]
+
+MAX_HASHTAGS = 5  # limite do Instagram; #constroigo não entra (é o próprio perfil)
+
+
+def limpar_hashtags(texto):
+    """Deixa no máximo 5 hashtags (sem #constroigo), todas na última linha."""
+    import re
+    tags, vistas = [], set()
+    for t in re.findall(r"#\w+", texto):
+        k = t.lower()
+        if k == "#constroigo" or k in vistas:
+            continue
+        vistas.add(k)
+        tags.append(t)
+    corpo = re.sub(r"[ \t]*#\w+", "", texto)
+    corpo = re.sub(r"\n{3,}", "\n\n", corpo).rstrip()
+    return corpo + ("\n\n" + " ".join(tags[:MAX_HASHTAGS]) if tags else "")
