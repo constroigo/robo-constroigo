@@ -1,0 +1,71 @@
+{
+  "tag": "ALERTA",
+  "local": "BRASIL",
+  "titulo": "Construtoras freiam lançamentos para 2027",
+  "patrocinador": "Santa Tereza",
+  "tema": "vermelho",
+  "fonte": "Fonte: Folha de S.Paulo, com dados de Cbic, FGV, Abrainc e Caged",
+  "autor": "Gencerico Jayme · CEO da Santa Tereza",
+  "foto_autor": "assets/autores/sem-foto.png",
+  "reel": false,
+  "colaboradores": [],
+  "cards": [
+    {
+      "imagem": "especiais/img/freio-lancamentos.png",
+      "credito_imagem": "Arte: Constrói GO · dados Cbic",
+      "posicao_imagem": "center 50%",
+      "chamada": "Alerta para 2027",
+      "tam_titulo": 62,
+      "titulo": "Construtoras freiam lançamentos para 2027",
+      "texto": "Juros altos, câmbio, insumos caros e falta de mão de obra fazem o setor pisar no freio. E o estoque de imóveis já é o maior da série."
+    },
+    {
+      "chamada": "Os números",
+      "titulo": "O mercado já sente",
+      "itens": [
+        "Lançamentos para a classe média: −36% no ano até novembro",
+        "1 em cada 5 vendas foi distratada em 2026 (Abrainc)",
+        "Estoque de 382 mil imóveis: 10,2 meses para vender",
+        "Só o Minha Casa, Minha Vida segue preservado"
+      ]
+    },
+    {
+      "imagem": "especiais/img/freio-incc-ipca.png",
+      "credito_imagem": "Arte: Constrói GO · dados FGV e IBGE",
+      "posicao_imagem": "center 50%",
+      "chamada": "Custo da obra",
+      "titulo": "INCC roda acima da inflação desde 2020",
+      "texto": "Em 12 meses até novembro, o INCC-M subiu 6,77%. A mão de obra é o item que mais pesa, segundo o FGV Ibre."
+    },
+    {
+      "chamada": "Confiança em queda",
+      "titulo": "Empresário pessimista",
+      "itens": [
+        "Confiança da Construção (FGV): 85,8 pontos em novembro, abaixo de 100 é pessimismo",
+        "Expectativas: 84,9 pontos, o menor nível desde junho de 2020",
+        "Outubro: construção foi o setor que mais fechou vagas, saldo de −12.215 (Caged)"
+      ]
+    },
+    {
+      "chamada": "A tempestade perfeita",
+      "titulo": "O que pesa em 2027",
+      "itens": [
+        "Juros altos e crédito caro",
+        "Dólar e insumos mais caros",
+        "Nova jornada: +6% a 7% no custo da unidade (SindusCon-SP)",
+        "Reforma tributária: rever contratos e preços"
+      ]
+    },
+    {
+      "chamada": "Olhar de quem está no canteiro",
+      "titulo": "Quem planejar, atravessa",
+      "itens": [
+        "Planejamento mais preciso de prazo e custo",
+        "Industrializar o canteiro: formas, escoramentos e sistemas que poupam mão de obra",
+        "Rever contratos e fornecedores para a reforma tributária",
+        "Produtividade virou questão de sobrevivência"
+      ]
+    }
+  ],
+  "legenda": "🚨 Construtoras freiam lançamentos para 2027.\n\nJuros altos, crédito caro, famílias endividadas, insumos em alta, falta de mão de obra e incertezas com a reforma tributária e a nova jornada. Segundo a Folha de S.Paulo, entidades e empresários já projetam desaceleração da construção no ano que vem.\n\n📊 Os números:\n• Lançamentos para a classe média caíram 36% no ano até novembro\n• 1 em cada 5 vendas foi distratada em 2026 (Abrainc)\n• Estoque de 382 mil imóveis, ou 10,2 meses para vender (Cbic)\n• INCC acumula alta de 67,93% desde 2020, contra 44,86% do IPCA\n• Confiança da Construção em 85,8 pontos, patamar de pessimismo (FGV)\n• Em outubro, a construção foi o setor que mais fechou vagas (Caged)\n\nA Cbic fala em uma possível \"tempestade perfeita\". Só o Minha Casa, Minha Vida segue preservado, por contar com recursos públicos.\n\n💡 Olhar de quem está no canteiro: quem planejar atravessa melhor. Prazo e custo bem controlados, canteiro mais industrializado e contratos revistos para a reforma tributária fazem a diferença em 2027.\n\nVocê já sente esse freio no seu mercado? Conta nos comentários 👇\n\n➡️ Arraste para o lado.\n\n✍️ Por Gencerico Jayme, CEO da Santa Tereza\n📰 Fonte: Folha de S.Paulo, com dados de Cbic, FGV, Abrainc e Caged\n🤝 Oferecimento: Santa Tereza · Formas, andaimes e escoramentos · (62) 3282-3347\n\n#construcaocivil #mercadoimobiliario #incorporacao #engenharia #goias"
+}

@@ -78,6 +78,8 @@ PATROCINADORES = [
      "contato": ["@sinduscongo · (62) 3095-5162", "sinduscongoias.com.br"]},
     {"nome": "XCO Engenharia", "logo": "assets/patrocinadores/xco-engenharia.png", "rodizio": False,
      "contato": ["@pollyanacarvalho.eng", "Vistorias, laudos e perícias"]},
+    {"nome": "Santa Tereza", "logo": "assets/patrocinadores/santa-tereza.png", "rodizio": False,
+     "contato": ["(62) 3282-3347", "contato@stereza.com.br"]},
 ]
 
 # Anunciante preferido por assunto do post (o resto entra em rodízio).
