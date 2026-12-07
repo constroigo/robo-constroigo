@@ -1,0 +1,42 @@
+name: Buscar fotos (candidatas)
+
+on:
+  workflow_dispatch:
+    inputs:
+      busca:
+        description: "Busca em inglês"
+        required: true
+      pasta:
+        description: "Nome da pasta em candidatas/"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests==2.32.3
+      - env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          BUSCA: ${{ inputs.busca }}
+          PASTA: ${{ inputs.pasta }}
+        run: |
+          python - <<'PY'
+          import os, requests
+          from pathlib import Path
+          d = Path("candidatas") / os.environ["PASTA"]; d.mkdir(parents=True, exist_ok=True)
+          r = requests.get("https://pixabay.com/api/", params={"key": os.environ["PIXABAY_API_KEY"], "q": os.environ["BUSCA"],
+              "image_type": "photo", "safesearch": "true", "per_page": 12, "order": "popular"}, timeout=30)
+          for f in r.json().get("hits", [])[:12]:
+              img = requests.get(f["webformatURL"].replace("_640", "_960"), timeout=60)
+              if not img.ok: img = requests.get(f["webformatURL"], timeout=60)
+              (d / f"{f['id']}_{f['user']}.jpg").write_bytes(img.content)
+              big = requests.get(f["largeImageURL"], timeout=60)
+              if big.ok: (d / f"{f['id']}_{f['user']}_big.jpg").write_bytes(big.content)
+          PY
+      - run: |
+          git config user.name "robo-constroigo"; git config user.email "robo@constroigo"
+          git add candidatas && git commit -m "Candidatas: ${{ inputs.pasta }}" && git pull --rebase && git push || true
