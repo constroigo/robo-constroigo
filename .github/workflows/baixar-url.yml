@@ -23,7 +23,7 @@ jobs:
           PASTA: ${{ inputs.pasta }}
         run: |
           mkdir -p "especiais/img/$PASTA"; i=1
-          for u in $URLS; do curl -sL -A "Mozilla/5.0" -o "especiais/img/$PASTA/$i.${u##*.}" "$u"; i=$((i+1)); done
+          for u in $URLS; do curl -sL -A "Mozilla/5.0" -o "especiais/img/$PASTA/$i.img" "$u" || echo "falhou $u"; i=$((i+1)); done
           ls -la "especiais/img/$PASTA"
       - run: |
           git config user.name "robo-constroigo"; git config user.email "robo@constroigo"
