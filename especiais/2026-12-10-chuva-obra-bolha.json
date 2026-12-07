@@ -1,0 +1,66 @@
+{
+  "tag": "TÉCNICA",
+  "local": "OBRA",
+  "titulo": "Choveu, a obra parou. E se fosse numa bolha?",
+  "patrocinador": "H2R Engenharia",
+  "tema": "azul",
+  "fonte": "Fontes: Dezeen, Governo de Shenzhen e Poder360",
+  "reel": false,
+  "colaboradores": [],
+  "cards": [
+    {
+      "chamada": "Obra técnica",
+      "titulo": "Choveu, a obra parou. E se fosse numa bolha?",
+      "texto": "Estragos, retrabalho e a solução que vem da China."
+    },
+    {
+      "chamada": "Os estragos",
+      "titulo": "O que a chuva estraga na obra",
+      "itens": [
+        "Terraplenagem: solo encharcado sai da umidade ótima e a camada tem que ser refeita",
+        "Concreto: água a mais lava a pasta e derruba a resistência",
+        "Taludes e drenagem: erosão e assoreamento",
+        "Alvenaria, reboco externo e impermeabilização: frente parada"
+      ]
+    },
+    {
+      "chamada": "Retrabalho",
+      "titulo": "Você paga duas vezes",
+      "itens": [
+        "Paga para fazer e paga para refazer",
+        "Equipe e máquina paradas, com o custo indireto correndo",
+        "Cronograma estourado vira multa e cliente insatisfeito",
+        "E a patologia aparece depois: fissura, infiltração, recalque"
+      ]
+    },
+    {
+      "chamada": "O que dá para fazer hoje",
+      "titulo": "Como reduzir o estrago",
+      "itens": [
+        "Chuva no cronograma, com o histórico pluviométrico da região",
+        "Drenagem provisória antes de abrir a frente",
+        "Selar a camada compactada no fim do dia",
+        "Proteger o concreto fresco e ter frentes cobertas como plano B"
+      ]
+    },
+    {
+      "imagem": "especiais/img/bolha-china.png",
+      "credito_imagem": "Ilustração: Constrói GO",
+      "posicao_imagem": "center 60%",
+      "chamada": "A solução que vem da China",
+      "titulo": "Obra dentro de uma bolha",
+      "texto": "Em Jinan, uma cúpula inflável de 50 m de altura cobre 20 mil m² de canteiro. Membrana de PVDF, sem pilares, com ar fresco e controle de poeira. Já há bolhas em Guangzhou e Shenzhen."
+    },
+    {
+      "chamada": "Olhar de quem está no canteiro",
+      "titulo": "E se fosse uma indústria inteira?",
+      "itens": [
+        "Obra o ano todo, sem parar na chuva",
+        "Prazo previsível, contrato mais seguro",
+        "Ideal para obras sensíveis: alimentícia, farmacêutica, perto de bairros e hospitais",
+        "A China já faz. A pergunta é quando chega aqui"
+      ]
+    }
+  ],
+  "legenda": "🌧️ Choveu, a obra parou. E se fosse numa bolha?\n\nQuem é do canteiro sabe: a chuva não só atrasa, ela estraga. Solo encharcado na terraplenagem, concreto com água a mais, talude erodido, drenagem assoreada. E aí vem o retrabalho: você paga para fazer e paga de novo para refazer, com equipe e máquina paradas e o custo indireto correndo.\n\n✅ O que dá para fazer hoje: colocar a chuva no cronograma desde o início, abrir drenagem provisória antes da frente de serviço, selar a camada compactada no fim do dia e proteger o concreto fresco.\n\n🇨🇳 E o futuro já tem cara: na China, canteiros inteiros estão sendo cobertos por bolhas infláveis. Em Jinan, a cúpula tem 50 m de altura e cobre 20 mil m², sem pilares. Segundo os responsáveis, ela bloqueia 90% da poeira, reduz 80% do ruído e protege a obra de vento, chuva e neve. Guangzhou e Shenzhen já usam a mesma solução.\n\n💡 Olhar de quem está no canteiro: imagine um galpão industrial inteiro sendo construído dentro de uma bolha, sem parar na chuva e sem levantar poeira. Para obras sensíveis, essa solução ainda vai chegar aqui, e provavelmente vai vir da China.\n\nSua obra já parou por causa da chuva esse ano? Conta nos comentários 👇\n\n➡️ Arraste para o lado.\n\n✍️ Por Higor Siqueira\n📰 Fontes: Dezeen, Governo de Shenzhen e Poder360\n🤝 Oferecimento: H2R Engenharia\n\n#construcaocivil #engenharia #terraplenagem #chuva #goias"
+}
