@@ -1,0 +1,30 @@
+name: Baixar imagem por URL
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "URLs separadas por espaço"
+        required: true
+      pasta:
+        description: "Pasta em especiais/img/"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          URLS: ${{ inputs.urls }}
+          PASTA: ${{ inputs.pasta }}
+        run: |
+          mkdir -p "especiais/img/$PASTA"; i=1
+          for u in $URLS; do curl -sL -A "Mozilla/5.0" -o "especiais/img/$PASTA/$i.${u##*.}" "$u"; i=$((i+1)); done
+          ls -la "especiais/img/$PASTA"
+      - run: |
+          git config user.name "robo-constroigo"; git config user.email "robo@constroigo"
+          git add especiais/img && git commit -m "Imagens: ${{ inputs.pasta }}" && git pull --rebase && git push || true
