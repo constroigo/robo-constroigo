@@ -3,7 +3,7 @@ name: Fixar frases no topo
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ["Frases (stories)"]
+    workflows: ["Stories de frases"]
     types: [completed]
   issues:
     types: [opened, closed]
