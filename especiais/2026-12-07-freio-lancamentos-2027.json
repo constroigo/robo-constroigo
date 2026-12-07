@@ -1,7 +1,7 @@
 {
   "tag": "ALERTA",
   "local": "BRASIL",
-  "titulo": "Construtoras freiam lançamentos para 2027",
+  "titulo": "A construção vai pisar no freio em 2027?",
   "patrocinador": "Santa Tereza",
   "tema": "vermelho",
   "fonte": "Fonte: Folha de S.Paulo, com dados de Cbic, FGV, Abrainc e Caged",
@@ -11,23 +11,22 @@
   "colaboradores": [],
   "cards": [
     {
+      "busca_foto": "bricklayer construction worker",
+      "credito_imagem": "Imagem ilustrativa: Pixabay",
+      "posicao_imagem": "center 30%",
+      "chamada": "Alerta para 2027",
+      "tam_titulo": 78,
+      "titulo": "A construção vai pisar no freio?",
+      "texto": "Juros, dólar e falta de mão de obra já travam os lançamentos."
+    },
+    {
       "imagem": "especiais/img/freio-lancamentos.png",
       "credito_imagem": "Arte: Constrói GO · dados Cbic",
       "posicao_imagem": "center 50%",
-      "chamada": "Alerta para 2027",
-      "tam_titulo": 62,
-      "titulo": "Construtoras freiam lançamentos para 2027",
-      "texto": "Juros altos, câmbio, insumos caros e falta de mão de obra fazem o setor pisar no freio, enquanto o estoque de imóveis cresce."
-    },
-    {
       "chamada": "Os números",
-      "titulo": "O mercado já sente",
-      "itens": [
-        "Lançamentos para a classe média: −36% no ano até novembro",
-        "1 em cada 5 vendas foi distratada em 2026 (Abrainc)",
-        "Estoque de 382 mil imóveis: 10,2 meses para vender",
-        "Só o Minha Casa, Minha Vida segue preservado"
-      ]
+      "tam_titulo": 58,
+      "titulo": "Lançamentos caem, estoque sobe",
+      "texto": "Lançamentos para a classe média: −36% no ano. 1 em cada 5 vendas foi distratada em 2026 (Abrainc)."
     },
     {
       "imagem": "especiais/img/freio-incc-ipca.png",
