@@ -24,7 +24,7 @@
   .meio { display: flex; flex-direction: column; gap: 18px; }
   .destaque { font-weight: 800; letter-spacing: -0.05em; line-height: 0.95; color: {{ e.destaque }}; }
   h1 { margin: 0; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
-  .resumo { margin: 0; font-size: 28px; line-height: 1.4; color: {{ e.sub }}; }
+  .resumo { margin: 0; font-size: 36px; line-height: 1.38; color: {{ e.sub }}; }
   .base { display: flex; flex-direction: column; gap: 22px; }
   .oferecimento { display: flex; align-items: center; justify-content: space-between; background: #FFFFFF;
                   color: #0F2747; border-radius: 14px; padding: 12px 26px;
@@ -66,8 +66,8 @@
       {% if destaque %}<span class="destaque" style="font-size: {{ (tam_destaque * 0.55)|int }}px">{{ destaque }}</span>{% endif %}
       <h1 style="font-size: {{ (tam_manchete * 0.8)|int }}px">{{ manchete }}</h1>
       {% if resumo %}<p class="resumo">{{ resumo }}</p>{% endif %}
-      {% if itens %}<div style="display: flex; flex-direction: column; gap: 10px; margin-top: 6px">
-        {% for item in itens %}<div style="display: flex; align-items: center; gap: 16px; font-size: 27px; font-weight: 600"><span style="width: 18px; height: 18px; background: {{ e.destaque }}; border-radius: 4px; flex-shrink: 0"></span>{{ item }}</div>{% endfor %}
+      {% if itens %}<div style="display: flex; flex-direction: column; gap: 14px; margin-top: 8px">
+        {% for item in itens %}<div style="display: flex; align-items: center; gap: 18px; font-size: 35px; font-weight: 600"><span style="width: 22px; height: 22px; background: {{ e.destaque }}; border-radius: 4px; flex-shrink: 0"></span>{{ item }}</div>{% endfor %}
       </div>{% endif %}
     </div>
 
