@@ -1,0 +1,74 @@
+{
+  "tag": "EVENTO",
+  "local": "GOIÂNIA",
+  "titulo": "O futuro da construção se constrói em comunidade",
+  "patrocinador": "Sinduscon-GO",
+  "tema": "azul",
+  "selo": "Constrói GO esteve lá",
+  "fonte": "Fonte: Comunidade da Construção GO",
+  "reel": false,
+  "colaboradores": ["sinduscongo"],
+  "cards": [
+    {
+      "imagem": "especiais/img/ccgo/salao.jpg",
+      "credito_imagem": "Foto: Constrói GO",
+      "posicao_imagem": "center 55%",
+      "chamada": "Encerramento do 19º Ciclo de Ações",
+      "titulo": "O futuro da construção se constrói em comunidade",
+      "texto": "Almoço de encerramento da Comunidade da Construção GO, no Sinduscon-GO."
+    },
+    {
+      "imagem": "especiais/img/ccgo/oswaldo.jpg",
+      "credito_imagem": "Foto: Constrói GO",
+      "posicao_imagem": "center 45%",
+      "chamada": "Desde 2002",
+      "titulo": "Comunidade da Construção GO em números",
+      "itens": [
+        "19 ciclos de ações",
+        "Mais de 380 ações técnicas e 1.290 horas",
+        "Mais de 16.100 participantes"
+      ]
+    },
+    {
+      "imagem": "especiais/img/ccgo/helena.jpg",
+      "credito_imagem": "Foto: Constrói GO",
+      "posicao_imagem": "center 40%",
+      "chamada": "Inovação e sustentabilidade",
+      "titulo": "Living Lab C, da UFG",
+      "texto": "A professora Helena Carasek apresentou o Living Lab C, que leva inovação e sustentabilidade para a construção civil no 2º ciclo, de 2025 a 2028, com cocriação e testes em obras reais."
+    },
+    {
+      "imagem": "especiais/img/ccgo/cinthia.jpg",
+      "credito_imagem": "Foto: Constrói GO",
+      "posicao_imagem": "center 30%",
+      "chamada": "Projeto ECOS+",
+      "titulo": "ESG medido mês a mês nas obras",
+      "itens": [
+        "16 construtoras e mais de 20 obras indicadas, com a H2R entre elas",
+        "Resíduos, carbono, água, industrialização e maturidade ESG",
+        "Adesão aberta até 11 de janeiro"
+      ]
+    },
+    {
+      "imagem": "especiais/img/ccgo/homenagem.jpg",
+      "credito_imagem": "Foto: Constrói GO",
+      "posicao_imagem": "center 35%",
+      "chamada": "Projetando 2027",
+      "titulo": "O que vem por aí",
+      "itens": [
+        "GTs de BIM, Norma de Desempenho e Living Lab C",
+        "Conformidade de concretos e argamassas",
+        "Missões técnicas a Londres (maio) e Chicago (outubro)"
+      ]
+    },
+    {
+      "imagem": "especiais/img/ccgo/grupo.jpg",
+      "credito_imagem": "Foto: Constrói GO",
+      "posicao_imagem": "center 45%",
+      "chamada": "Quem esteve lá",
+      "titulo": "Construção goiana reunida",
+      "texto": "Com o professor Oswaldo Cascudo e a professora Helena Carasek à frente, o almoço reuniu construtoras, entidades, universidade e consultores do setor."
+    }
+  ],
+  "legenda": "🤝 O futuro da construção civil não se constrói sozinho. Constrói-se em comunidade.\n\nO Constrói GO esteve no almoço de encerramento do 19º Ciclo de Ações da Comunidade da Construção GO, no Sinduscon-GO, uma iniciativa com a ABCP e a UFG.\n\n📊 Desde 2002, foram 19 ciclos, mais de 380 ações técnicas, mais de 1.290 horas e mais de 16.100 participantes.\n\n🌱 Destaques:\n• Living Lab C (UFG): inovação e sustentabilidade na construção civil, com a professora Helena Carasek\n• Projeto ECOS+: indicadores de ESG medidos mês a mês em 16 construtoras e mais de 20 obras, com consultoria de Camila Abigail Storti (Abissal) e Cínthia Martins (Recurso Sustentável). A adesão vai até 11 de janeiro\n• Para 2027: GTs de BIM, Norma de Desempenho e Living Lab C, e missões técnicas a Londres e Chicago\n\n👏 Parabéns ao professor Oswaldo Cascudo e à professora Helena Carasek, que conduziram o encontro. Também estiveram lá Idebrair Freitas, presidente do Sinduscon-GO, Carol Lacerda, presidente eleita do Sinduscon-GO, Tatiana Jucá, presidente eleita do Crea-GO, e César Mortari.\n\n💡 Olhar de quem está no canteiro: a H2R faz parte do ECOS+. Medir resíduos, carbono e água na obra é o primeiro passo para construir melhor e gastar menos.\n\n✍️ Por Higor Siqueira\n📸 Fotos: Constrói GO\n🤝 Oferecimento: Sinduscon-GO e Comunidade da Construção GO\n\n#construcaocivil #sustentabilidade #esg #goiania #goias"
+}
