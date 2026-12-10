@@ -1,5 +1,6 @@
 {% extends "_base.html" %}
 {% block meio %}
+  <style>.resumo{font-size:39px;line-height:1.4}.itens li{font-size:38px}.chamada{font-size:44px}</style>
   {% if chamada %}<p class="chamada">{{ chamada }}</p>{% endif %}
   {% if mostrar_marca %}
     <div class="marca-grande">{{ blocos(130) }}<span class="nome">constrói</span><span class="go">GO</span></div>
