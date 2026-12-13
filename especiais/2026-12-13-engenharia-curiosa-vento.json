@@ -1,0 +1,64 @@
+{
+  "tag": "ALMANAQUE",
+  "local": "VOCÊ SABIA?",
+  "titulo": "Dá para fabricar vento?",
+  "patrocinador": "H2R Engenharia",
+  "tema": "azul",
+  "fonte": "Fontes: Engenharia Curiosa (Cezar Mortari), UFRGS e Revista Eletrônica de Engenharia Civil (UFG)",
+  "reel": false,
+  "cards": [
+    {
+      "imagem": "especiais/img/mortari/mortari-1.jpg",
+      "credito_imagem": "Imagem: Engenharia Curiosa/Cezar Mortari",
+      "chamada": "Almanaque Constrói GO",
+      "titulo": "Dá para fabricar vento?",
+      "texto": "Com Cezar Mortari, do canal Engenharia Curiosa."
+    },
+    {
+      "imagem": "especiais/img/mortari/ponte.jpg",
+      "credito_imagem": "Imagem ilustrativa · Kanenori/Pixabay",
+      "chamada": "1940 · Tacoma, EUA",
+      "titulo": "O vento que derrubou uma ponte",
+      "texto": "A ponte de Tacoma caiu só 4 meses depois de inaugurada, torcendo com ventos de cerca de 64 km/h. Virou a aula mais famosa da engenharia do vento."
+    },
+    {
+      "imagem": "especiais/img/mortari/mortari-2.jpg",
+      "credito_imagem": "Imagem: Engenharia Curiosa/Cezar Mortari",
+      "posicao_imagem": "center 30%",
+      "chamada": "Como funciona",
+      "titulo": "O túnel de vento",
+      "texto": "Uma maquete em escala enfrenta um vento que imita o vento real. Sensores medem pressões e vibrações antes de a obra existir."
+    },
+    {
+      "imagem": "especiais/img/mortari/predios.jpg",
+      "credito_imagem": "Imagem ilustrativa · Mode21/Pixabay",
+      "chamada": "Desde 1977 · Porto Alegre",
+      "titulo": "O pioneiro do Brasil fica na UFRGS",
+      "itens": [
+        "Túnel de Vento Prof. Joaquim Blessmann",
+        "Primeiro túnel de camada limite do país",
+        "Feito para ensaiar modelos de construções"
+      ]
+    },
+    {
+      "imagem": "especiais/img/mortari/predios2.jpg",
+      "credito_imagem": "Imagem ilustrativa · ArtisticOperations/Pixabay",
+      "chamada": "Pra que serve",
+      "titulo": "Onde o vento manda",
+      "itens": [
+        "Prédios altos e pontes estaiadas",
+        "Coberturas de estádios e torres",
+        "Ventilação de galpões industriais"
+      ]
+    },
+    {
+      "imagem": "especiais/img/mortari/mortari-1.jpg",
+      "credito_imagem": "Imagem: Engenharia Curiosa/Cezar Mortari",
+      "posicao_imagem": "center 25%",
+      "chamada": "Indicação Constrói GO",
+      "titulo": "Siga o Engenharia Curiosa",
+      "texto": "Episódios curtos do engenheiro civil Cezar Mortari sobre as curiosidades da engenharia. Assista ao episódio completo no YouTube!"
+    }
+  ],
+  "legenda": "🌪️ Você sabia que dá para \"fabricar\" vento?\n\nEm 1940, a ponte de Tacoma, nos EUA, caiu só 4 meses depois de inaugurada, torcendo com ventos de cerca de 64 km/h. Desde então, a engenharia aprendeu a testar o vento antes de construir.\n\n🔬 É para isso que serve o túnel de vento: uma maquete em escala enfrenta um vento que imita o vento real, e sensores medem pressões e vibrações antes de a obra existir.\n\n🇧🇷 O pioneiro do Brasil é o Túnel de Vento Prof. Joaquim Blessmann, da UFRGS, em operação desde 1977 e feito para ensaiar modelos de construções.\n\n🏙️ Ele ajuda a projetar prédios altos, pontes estaiadas, coberturas, torres e até a ventilação de galpões industriais.\n\n🎬 Quem conta essa história é o engenheiro civil Cezar Mortari, no canal Engenharia Curiosa. Vale demais seguir!\n▶️ Episódio completo: youtu.be/kdB8TB1vhLg\n\n👇 Você já conhecia o túnel de vento? Conta aqui!\n\n📚 Almanaque Constrói GO\n✍️ Por Higor Siqueira\n🎥 Imagens: Engenharia Curiosa/Cezar Mortari e Pixabay (ilustrativas)\n🤝 Oferecimento: H2R Engenharia\n\n#engenhariacivil #engenharia #tuneldevento #vocesabia #construcaocivil"
+}
