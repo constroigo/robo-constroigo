@@ -2,7 +2,7 @@
   "tag": "ALMANAQUE",
   "local": "VOCÊ SABIA?",
   "titulo": "Dá para fabricar vento?",
-  "patrocinador": "H2R Engenharia",
+  "patrocinador": "Engenharia Curiosa",
   "tema": "azul",
   "fonte": "Fontes: Engenharia Curiosa (Cezar Mortari), UFRGS e Revista Eletrônica de Engenharia Civil (UFG)",
   "reel": false,
@@ -57,8 +57,12 @@
       "posicao_imagem": "center 25%",
       "chamada": "Indicação Constrói GO",
       "titulo": "Siga o Engenharia Curiosa",
-      "texto": "Episódios curtos do engenheiro civil Cezar Mortari sobre as curiosidades da engenharia. Assista ao episódio completo no YouTube!"
+      "itens": [
+        "YouTube: @engenhariacuriosa9408",
+        "Quase 10 mil inscritos e 275 vídeos",
+        "Curiosidades da engenharia, por Cezar Mortari"
+      ]
     }
   ],
-  "legenda": "🌪️ Você sabia que dá para \"fabricar\" vento?\n\nEm 1940, a ponte de Tacoma, nos EUA, caiu só 4 meses depois de inaugurada, torcendo com ventos de cerca de 64 km/h. Desde então, a engenharia aprendeu a testar o vento antes de construir.\n\n🔬 É para isso que serve o túnel de vento: uma maquete em escala enfrenta um vento que imita o vento real, e sensores medem pressões e vibrações antes de a obra existir.\n\n🇧🇷 O pioneiro do Brasil é o Túnel de Vento Prof. Joaquim Blessmann, da UFRGS, em operação desde 1977 e feito para ensaiar modelos de construções.\n\n🏙️ Ele ajuda a projetar prédios altos, pontes estaiadas, coberturas, torres e até a ventilação de galpões industriais.\n\n🎬 Quem conta essa história é o engenheiro civil Cezar Mortari, no canal Engenharia Curiosa. Vale demais seguir!\n▶️ Episódio completo: youtu.be/kdB8TB1vhLg\n\n👇 Você já conhecia o túnel de vento? Conta aqui!\n\n📚 Almanaque Constrói GO\n✍️ Por Higor Siqueira\n🎥 Imagens: Engenharia Curiosa/Cezar Mortari e Pixabay (ilustrativas)\n🤝 Oferecimento: H2R Engenharia\n\n#engenhariacivil #engenharia #tuneldevento #vocesabia #construcaocivil"
+  "legenda": "🌪️ Você sabia que dá para \"fabricar\" vento?\n\nEm 1940, a ponte de Tacoma, nos EUA, caiu só 4 meses depois de inaugurada, torcendo com ventos de cerca de 64 km/h. Desde então, a engenharia aprendeu a testar o vento antes de construir.\n\n🔬 É para isso que serve o túnel de vento: uma maquete em escala enfrenta um vento que imita o vento real, e sensores medem pressões e vibrações antes de a obra existir.\n\n🇧🇷 O pioneiro do Brasil é o Túnel de Vento Prof. Joaquim Blessmann, da UFRGS, em operação desde 1977 e feito para ensaiar modelos de construções.\n\n🏙️ Ele ajuda a projetar prédios altos, pontes estaiadas, coberturas, torres e até a ventilação de galpões industriais.\n\n🎬 Quem conta essa história é o engenheiro civil Cezar Mortari, no canal Engenharia Curiosa: quase 10 mil inscritos e 275 vídeos sobre as curiosidades da engenharia. Vale demais seguir!\n📺 YouTube: @engenhariacuriosa9408\n▶️ Episódio completo: youtu.be/kdB8TB1vhLg\n\n👇 Você já conhecia o túnel de vento? Conta aqui!\n\n📚 Almanaque Constrói GO\n✍️ Por Higor Siqueira\n🎥 Imagens: Engenharia Curiosa/Cezar Mortari e Pixabay (ilustrativas)\n🤝 Oferecimento: Engenharia Curiosa, por Cezar Mortari\n\n#engenhariacivil #engenharia #tuneldevento #vocesabia #construcaocivil"
 }

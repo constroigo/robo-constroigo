@@ -80,6 +80,8 @@ PATROCINADORES = [
      "contato": ["@pollyanacarvalho.eng", "Vistorias, laudos e perícias"]},
     {"nome": "Santa Tereza", "logo": "assets/patrocinadores/santa-tereza.png", "rodizio": False,
      "contato": ["(62) 3282-3347", "contato@stereza.com.br"]},
+    {"nome": "Engenharia Curiosa", "logo": "assets/patrocinadores/engenharia-curiosa.png", "rodizio": False,
+     "contato": ["YouTube @engenhariacuriosa9408", "Por Cezar Mortari"]},
 ]
 
 # Anunciante preferido por assunto do post (o resto entra em rodízio).
