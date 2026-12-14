@@ -5,7 +5,9 @@
   "patrocinador": "H2R Engenharia",
   "tema": "marinho",
   "fonte": "Fontes: SNIC, Banco Central, ANP, Cepea, Trading Economics, Agência Brasil e Sinduscon-GO",
-  "colaboradores": ["higorsiqueira"],
+  "colaboradores": [
+    "higorsiqueira"
+  ],
   "reel": false,
   "cards": [
     {
@@ -69,9 +71,14 @@
     },
     {
       "chamada": "Segundou! · 14/12",
-      "tam_titulo": 92,
-      "titulo": "Vídeo completo no YouTube",
-      "texto": "Higor Siqueira comenta tudo isso no @higorsiqueirah2r. E você: na sua obra ou loja, novembro foi melhor ou pior que o ano passado?"
+      "titulo": "Mais números da semana",
+      "itens": [
+        "Cimento por dia útil: 251,4 mil t (−4,3%); Sul e Sudeste −6,2%",
+        "Petróleo Brent a US$ 84,8: −8,3% no mês, menor nível em 4 meses",
+        "Minério de ferro a US$ 89,7/t: −15% em 12 meses",
+        "Focus: inflação de 5,18% em 2026 e 5,32% em 2027",
+        "Dólar +4,76% no ano; Ibovespa −7,4% em dezembro"
+      ]
     }
   ],
   "legenda": "SEGUNDOU! 🧱 O cimento travou. O dinheiro também.\n\nO resumo da semana para quem constrói, com Higor Siqueira:\n\n📉 Cimento (SNIC): novembro caiu 4,4%, a terceira queda seguida, e o ano virou no negativo (−0,2% de janeiro a novembro). No Centro-Oeste, −1,9%. O problema não é falta de gente trabalhando, é o custo do dinheiro travando a obra.\n\n🏦 Selic: o Copom manteve 13,75% na última reunião de 2026. Dólar a R$ 5,75 (+0,74% na semana e +3,28% em dezembro); Ibovespa −3% na semana.\n\n🟢 O que caiu no mês: alumínio −10,6%, cobre −10,8%, asfalto −6% (mas ainda +38% em 12 meses) e diesel S10 a R$ 7,11 nos postos (−1,1% na semana).\n\n🔴 O que subiu: madeira serrada +6,3% no mês, de olho nas formas e escoras. No agro, boi a R$ 395/15 kg (+23% em 12 meses) e soja a R$ 167,33 a saca em Paranaguá.\n\n⏰ Quarta (16) começa a escala 5×2: defina os novos horários da obra para não ter problema.\n\n📊 CUB-GO de novembro: R$ 2.866,02/m², +6,00% em 12 meses.\n\n▶️ Vídeo completo no YouTube: @higorsiqueirah2r\n\n👇 Na sua obra ou loja, novembro foi melhor ou pior que o ano passado?\n\n✍️ Por Higor Siqueira\n📰 Fontes: SNIC, Banco Central, ANP, Cepea, Trading Economics, Agência Brasil e Sinduscon-GO\n🤝 Oferecimento: H2R Engenharia\n\n#segundou #construcaocivil #cimento #insumos #goias"
