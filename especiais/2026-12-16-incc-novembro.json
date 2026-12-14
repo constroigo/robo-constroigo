@@ -1,0 +1,58 @@
+{
+  "tag": "CUSTO DA CONSTRUÇÃO",
+  "local": "BRASIL",
+  "titulo": "INCC-M de novembro: +0,30%",
+  "patrocinador": "H2R Engenharia",
+  "tema": "azul",
+  "fonte": "Fonte: FGV/Ibre (INCC-M) e Banco Central",
+  "reel": false,
+  "cards": [
+    {
+      "chamada": "FGV · INCC-M",
+      "tam_titulo": 96,
+      "titulo": "INCC-M de novembro: +0,30%",
+      "texto": "O custo da construção desacelerou no mês, mas já subiu 6,77% em 12 meses.",
+      "itens": [
+        "Outubro: +0,35%",
+        "No ano: +6,54%",
+        "Em 12 meses: +6,77%"
+      ]
+    },
+    {
+      "chamada": "Por grupo",
+      "titulo": "Material pesa mais que mão de obra",
+      "itens": [
+        "Materiais e equipamentos: +0,39% (out: +0,41%)",
+        "Mão de obra: +0,22% (out: +0,27%)",
+        "Serviços: −0,03% (out: +0,31%)"
+      ]
+    },
+    {
+      "chamada": "O que segurou",
+      "titulo": "Alívio na estrutura e nas máquinas",
+      "itens": [
+        "Materiais para estrutura: de +0,72% para +0,43%",
+        "Aluguel de máquinas e equipamentos: de +0,52% para +0,05%"
+      ]
+    },
+    {
+      "chamada": "Nas capitais",
+      "titulo": "5 de 7 desaceleraram",
+      "itens": [
+        "Desaceleraram: SP, Porto Alegre, BH, Brasília e Salvador",
+        "Maior alta do mês: Rio de Janeiro (+0,61%)",
+        "São Paulo lidera em 12 meses: +7,45%"
+      ]
+    },
+    {
+      "chamada": "Olhar de quem está no canteiro",
+      "titulo": "Obra sobe mais que a inflação",
+      "itens": [
+        "INCC-M em 12 meses (6,77%) acima do IPCA esperado para 2026 (5,18%, Focus)",
+        "Mão de obra ainda não tem o efeito da 5×2, que começa dia 16",
+        "Contratos corrigidos pelo INCC: confira o reajuste de dezembro"
+      ]
+    }
+  ],
+  "legenda": "📊 INCC-M de novembro: +0,30%.\n\nO custo da construção desacelerou em relação a outubro (+0,35%), mas já acumula 6,54% no ano e 6,77% em 12 meses, segundo a FGV.\n\n🧱 Por grupo:\n• Materiais e equipamentos: +0,39%\n• Mão de obra: +0,22%\n• Serviços: −0,03%\n\n🟢 O que segurou: materiais para estrutura (de +0,72% para +0,43%) e aluguel de máquinas e equipamentos (de +0,52% para +0,05%).\n\n🗺️ Nas capitais, 5 de 7 desaceleraram, incluindo Brasília. A maior alta do mês foi no Rio (+0,61%), e São Paulo lidera em 12 meses (+7,45%).\n\n💡 Olhar de quem está no canteiro: a obra está subindo mais que a inflação esperada para 2026 (5,18%, pelo Focus). E a mão de obra ainda não sente a escala 5×2, que começa dia 16. Quem tem contrato corrigido pelo INCC deve conferir o reajuste.\n\n👇 Na sua obra, o que mais subiu este ano?\n\n✍️ Por Higor Siqueira\n📰 Fontes: FGV/Ibre e Banco Central\n🤝 Oferecimento: H2R Engenharia\n\n#incc #custodaconstrucao #construcaocivil #orcamento #engenhariacivil"
+}

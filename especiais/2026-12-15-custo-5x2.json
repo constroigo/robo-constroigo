@@ -1,0 +1,72 @@
+{
+  "tag": "ALERTA",
+  "local": "GOIÁS",
+  "titulo": "Quanto a 5×2 vai custar na sua obra?",
+  "patrocinador": "H2R Engenharia",
+  "tema": "vermelho",
+  "fonte": "Fontes: Decreto da EC 141/2026, Sinduscon-GO (CUB nov/26), CBIC. Estimativa do Constrói GO",
+  "reel": false,
+  "cards": [
+    {
+      "chamada": "Começa quarta (16)",
+      "tam_titulo": 92,
+      "titulo": "Quanto a 5×2 vai custar na sua obra?",
+      "texto": "Fizemos a conta com o CUB de Goiás:",
+      "itens": [
+        "Hora trabalhada: +4,8%",
+        "CUB-GO: cerca de +R$ 69 por m²",
+        "Em 2027, a conta quase dobra"
+      ]
+    },
+    {
+      "chamada": "O que muda",
+      "titulo": "De 44 para 42 horas, sem cortar salário",
+      "itens": [
+        "Desde 16/12: 42 h por semana e 2 folgas",
+        "Divisor do salário cai de 220 para 210 horas",
+        "Cada hora fica 4,76% mais cara",
+        "16/12/2027: 40 h e divisor 200 (hora +10%)"
+      ]
+    },
+    {
+      "chamada": "A conta no CUB-GO",
+      "titulo": "+R$ 68,72 por m²",
+      "itens": [
+        "Mão de obra no CUB de novembro: R$ 1.443,02/m² (50,3%)",
+        "Com a hora 4,76% mais cara, sobe R$ 68,72/m²",
+        "CUB-GO iria de R$ 2.866 para cerca de R$ 2.935 (+2,4%)",
+        "Pedreiro: de R$ 14,46 para R$ 15,15 a hora"
+      ]
+    },
+    {
+      "chamada": "Na prática",
+      "titulo": "Quanto pesa no orçamento",
+      "itens": [
+        "Casa de 150 m²: cerca de +R$ 10,3 mil",
+        "Prédio de 5.000 m²: cerca de +R$ 344 mil",
+        "Repor as 2 h com hora extra (50%): mão de obra +6,1%, cerca de +R$ 88/m²"
+      ]
+    },
+    {
+      "chamada": "Dezembro de 2027",
+      "titulo": "A segunda etapa pesa mais",
+      "itens": [
+        "Com 40 h, a hora sobe 10%: cerca de +R$ 144/m² (+5% no CUB)",
+        "A CBIC estima até 15% a mais no custo da mão de obra",
+        "Ou 288 mil contratações a mais no setor"
+      ]
+    },
+    {
+      "chamada": "Olhar de quem está no canteiro",
+      "titulo": "O que fazer agora",
+      "itens": [
+        "Revise orçamentos e cronogramas de 2027",
+        "Planeje turnos e produtividade por equipe",
+        "Industrialize: pré-moldados, formas e menos perda",
+        "Obra pública: pedir reequilíbrio do contrato"
+      ],
+      "texto": "Estimativa simplificada: só a mão de obra do CUB, sem encargos e sem ganho de produtividade."
+    }
+  ],
+  "legenda": "⏰ A escala 5×2 começa nesta quarta (16). Quanto ela vai custar na sua obra?\n\nFizemos a conta com o CUB de Goiás:\n\n📌 O que muda: a jornada cai de 44 para 42 horas semanais, com 2 folgas e sem corte de salário. O divisor do salário passa de 220 para 210 horas, então cada hora fica 4,76% mais cara.\n\n🧮 No CUB-GO de novembro, a mão de obra é R$ 1.443,02 por m² (50,3%). Com a hora 4,76% mais cara, são cerca de R$ 68,72 a mais por m²: o CUB iria de R$ 2.866 para perto de R$ 2.935 (+2,4%). A hora do pedreiro passa de R$ 14,46 para R$ 15,15.\n\n🏠 Casa de 150 m²: cerca de +R$ 10,3 mil. Prédio de 5.000 m²: cerca de +R$ 344 mil. Se repor as 2 horas com hora extra a 50%, a mão de obra sobe 6,1% (cerca de +R$ 88/m²).\n\n📅 Em 16/12/2027 vem a segunda etapa: 40 horas, hora 10% mais cara e cerca de +R$ 144/m² (+5% no CUB). A CBIC estima até 15% a mais no custo da mão de obra do setor.\n\n💡 Olhar de quem está no canteiro: revise orçamentos e cronogramas de 2027, planeje turnos, invista em produtividade e industrialização. Em obra pública com contrato anterior, peça o reequilíbrio.\n\n⚠️ Estimativa simplificada do Constrói GO: considera só a mão de obra do CUB, sem encargos sociais e sem ganho de produtividade. Cada obra tem a sua conta.\n\n👇 Sua empresa já definiu os novos horários?\n\n✍️ Por Higor Siqueira\n📰 Fontes: Decreto da EC 141/2026, Sinduscon-GO e CBIC\n🤝 Oferecimento: H2R Engenharia\n\n#escala5x2 #construcaocivil #cub #orcamento #goias"
+}
