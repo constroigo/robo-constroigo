@@ -1,0 +1,69 @@
+{
+  "tag": "ALERTA",
+  "local": "BRASIL",
+  "titulo": "O custo oculto da escala 5×2",
+  "patrocinador": "H2R Engenharia",
+  "tema": "vermelho",
+  "fonte": "Fontes: CBIC (artigo de David Fratel, 14/12/2026; estudo de mar/2026), EC 141/2026",
+  "reel": false,
+  "cards": [
+    {
+      "imagem": "especiais/img/jornada-obra.jpg",
+      "credito_imagem": "Imagem ilustrativa · joffi/Pixabay",
+      "chamada": "Começou hoje: 42 horas",
+      "titulo": "O custo oculto da escala 5×2",
+      "texto": "No papel, a hora sobe 4,76%. Na obra, a hora produtiva fica 25% mais cara."
+    },
+    {
+      "chamada": "No papel",
+      "titulo": "+4,76% na hora",
+      "itens": [
+        "Jornada cai de 44 para 42 horas por semana",
+        "Divisor do salário cai de 220 para 210 horas",
+        "Salário-hora de R$ 10,00 vai para R$ 10,48",
+        "Mas essa é só a parte visível da conta"
+      ]
+    },
+    {
+      "chamada": "Na obra",
+      "titulo": "+25,36% na hora produtiva",
+      "itens": [
+        "Encargos sociais: de 131,31% para 176,80%",
+        "Custo da hora produtiva: de R$ 23,13 para R$ 29,00",
+        "Horas produtivas por ano: de 1.991 para 1.878",
+        "São 113 horas a menos por trabalhador"
+      ]
+    },
+    {
+      "chamada": "Por que sobe tanto",
+      "titulo": "Mais tempo pago sem produção",
+      "itens": [
+        "Com 2 folgas por semana, o DSR vai de 16,67% para 40%",
+        "Horas de DSR no ano: de 350 para 803",
+        "Grupo II dos encargos: de 50,44% para 82,57%",
+        "INSS, FGTS e Sistema S (36,80%) incidem em cascata"
+      ]
+    },
+    {
+      "chamada": "Dezembro de 2027",
+      "titulo": "E ainda vem a etapa de 40 horas",
+      "itens": [
+        "Divisor cai para 200 horas",
+        "Estudo da CBIC: até +15% no custo de mão de obra",
+        "Ou 288 mil trabalhadores a mais no setor",
+        "Cobrir com hora extra: R$ 20,3 bilhões por ano"
+      ]
+    },
+    {
+      "chamada": "O que fazer agora",
+      "titulo": "Refaça a conta da sua obra",
+      "itens": [
+        "Atualize os encargos sociais dos orçamentos",
+        "Revise contratos, prazos e cláusulas de reajuste",
+        "Planeje a produtividade do canteiro dia a dia",
+        "Avalie industrializar etapas da obra"
+      ]
+    }
+  ],
+  "legenda": "O CUSTO OCULTO DA ESCALA 5×2 ⚠️\n\nDesde hoje (16/12) vale a jornada de 42 horas semanais, com duas folgas por semana (EC 141/2026). No papel, o divisor do salário cai de 220 para 210 horas e a hora fica 4,76% mais cara. Mas a conta da obra é outra.\n\n📊 Segundo artigo de David Fratel, vice-presidente de relações trabalhistas da CBIC:\n• Encargos sociais: de 131,31% para 176,80%\n• Custo da hora produtiva: de R$ 23,13 para R$ 29,00 (+25,36%)\n• 113 horas produtivas a menos por trabalhador por ano\n\n🔎 Por quê? Com duas folgas, o DSR vai de 16,67% para 40%. E INSS, FGTS e Sistema S incidem em cascata sobre esse tempo pago sem produção.\n\n📅 Em dezembro de 2027 a jornada cai para 40 horas. Estudo da CBIC estima até 15% a mais no custo de mão de obra do setor, ou 288 mil trabalhadores a mais.\n\n✅ Refaça os encargos dos seus orçamentos, revise contratos e reajustes e planeje a produtividade do canteiro.\n\nOferecimento: H2R Engenharia | (62) 3249-5980 | @h2rengenhariagoiania\n\nFonte: CBIC\n\n#escala5x2 #construcaocivil #engenhariacivil #encargossociais #goiania"
+}
