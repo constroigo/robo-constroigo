@@ -1,0 +1,68 @@
+{
+  "tag": "EVENTO",
+  "local": "GOIÂNIA",
+  "titulo": "Um brinde ao que construímos juntos",
+  "patrocinador": "Sinduscon-GO",
+  "tema": "azul",
+  "selo": "Constrói GO esteve lá",
+  "fonte": "Fonte: Constrói GO, no evento",
+  "colaboradores": [
+    "sinduscongo"
+  ],
+  "reel": false,
+  "cards": [
+    {
+      "imagem": "especiais/img/sind-confra/vice.jpg",
+      "credito_imagem": "Foto: Constrói GO",
+      "chamada": "Confraternização da Diretoria",
+      "titulo": "Um brinde ao que construímos juntos",
+      "texto": "O Sinduscon-GO reuniu diretoria e convidados no espaço da FIEG."
+    },
+    {
+      "imagem": "especiais/img/sind-confra/telao.jpg",
+      "credito_imagem": "Foto: Constrói GO",
+      "posicao_imagem": "center 40%",
+      "chamada": "Sinduscon-GO · Espaço FIEG",
+      "titulo": "A noite da construção goiana",
+      "texto": "Diretoria, entidades e convidados fecharam 2026 juntos e de olho no que vem pela frente."
+    },
+    {
+      "imagem": "especiais/img/sind-confra/vice.jpg",
+      "credito_imagem": "Foto: Constrói GO",
+      "posicao_imagem": "center 25%",
+      "chamada": "Prefeitura de Goiânia",
+      "titulo": "Coronel Cláudia Lira",
+      "texto": "A vice-prefeita de Goiânia prestigiou a confraternização do setor."
+    },
+    {
+      "imagem": "especiais/img/sind-confra/carol.jpg",
+      "credito_imagem": "Foto: Constrói GO",
+      "posicao_imagem": "center 25%",
+      "chamada": "Sinduscon-GO",
+      "titulo": "Carol Lacerda",
+      "texto": "A presidente eleita do Sinduscon-GO, que assume a entidade na próxima gestão."
+    },
+    {
+      "imagem": "especiais/img/sind-confra/barba1.jpg",
+      "credito_imagem": "Foto: Constrói GO",
+      "posicao_imagem": "center 25%",
+      "chamada": "Quem esteve lá",
+      "titulo": "As lideranças da noite",
+      "itens": [
+        "Eduardo Aroeira, presidente da CBIC",
+        "Paulo Afonso Ferreira, da CNI",
+        "André Rocha, presidente da FIEG",
+        "Idebrair Freitas, presidente do Sinduscon-GO"
+      ]
+    },
+    {
+      "imagem": "especiais/img/sind-confra/grisalho.jpg",
+      "credito_imagem": "Foto: Constrói GO",
+      "posicao_imagem": "center 25%",
+      "chamada": "Olhar de quem está no canteiro",
+      "titulo": "Entidades unidas para 2027",
+      "texto": "Município, Sinduscon-GO, FIEG, CNI e CBIC na mesma sala. E 2027 vai pedir isso: a 5×2, a reforma tributária e os juros altos só se enfrentam com o setor unido."
+    }
+  ],
+  "legenda": "🥂 Um brinde ao que construímos juntos e ao que vem pela frente!\n\nO Constrói GO esteve na noite desta terça (15) na Confraternização da Diretoria do Sinduscon-GO, no espaço da FIEG, em Goiânia.\n\n👏 Prestigiaram a noite:\n• Coronel Cláudia Lira, vice-prefeita de Goiânia\n• Eduardo Aroeira, presidente da CBIC\n• Paulo Afonso Ferreira, da CNI\n• André Rocha, presidente da FIEG\n• Idebrair Freitas, presidente do Sinduscon-GO\n• Carol Lacerda, presidente eleita do Sinduscon-GO\n\nAlém de diretores, empresários e convidados do setor.\n\n💡 Olhar de quem está no canteiro: município, Sinduscon-GO, FIEG, CNI e CBIC na mesma sala. E 2027 vai pedir isso: a escala 5×2, a reforma tributária e os juros altos só se enfrentam com o setor unido.\n\n✍️ Por Higor Siqueira, diretor do Sinduscon-GO\n📸 Fotos: Constrói GO\n🤝 Oferecimento: Sinduscon-GO\n\n#sinduscongo #construcaocivil #fieg #cbic #goiania"
+}
