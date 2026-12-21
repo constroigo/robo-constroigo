@@ -1,0 +1,73 @@
+{
+  "tag": "OPINIÃO",
+  "local": "GOIÁS",
+  "titulo": "Pedágio em pista esburacada é justo?",
+  "patrocinador": "H2R Engenharia",
+  "tema": "vermelho",
+  "fonte": "Fonte dos dados: jornal O Popular (21/12/2026). Opinião: Higor Siqueira",
+  "reel": false,
+  "cards": [
+    {
+      "imagem": "especiais/img/pedagio-buraco.jpg",
+      "credito_imagem": "Imagem ilustrativa · odejacob/Pixabay",
+      "chamada": "Rota do Pequi · BR-060/153",
+      "titulo": "Você acha justo pagar pedágio em pista esburacada?",
+      "texto": "Sai a concessionária, ficam os buracos. E quem paga a conta é o motorista."
+    },
+    {
+      "chamada": "O que o jornal encontrou",
+      "titulo": "180 km de problemas",
+      "itens": [
+        "O Popular percorreu o trecho goiano da Rota do Pequi em 18/12",
+        "Buracos, remendos, deformações e pontos de alagamento",
+        "Pior trecho: entre Aparecida de Goiânia e Hidrolândia",
+        "Viadutos em Anápolis com rachaduras e remendos"
+      ]
+    },
+    {
+      "imagem": "especiais/img/asfalto-trinca.jpg",
+      "credito_imagem": "Imagem ilustrativa · PublicDomainPictures/Pixabay",
+      "chamada": "13 anos de concessão",
+      "titulo": "A duplicação prometida ficou no papel",
+      "itens": [
+        "2013: Triunfo vence o leilão das BRs 060, 153 e 262",
+        "Contrato de 30 anos previa duplicação e manutenção",
+        "2020: a concessionária pede a devolução da concessão",
+        "2022: multa de R$ 1,066 milhão do Procon Goiás"
+      ]
+    },
+    {
+      "chamada": "O que vem agora",
+      "titulo": "Nova dona, mesma pista",
+      "itens": [
+        "Lucena Infraestrutura venceu o leilão em 11/12",
+        "Tarifa em Alexânia: de R$ 7,43 para R$ 6,49",
+        "Em Goianápolis: de R$ 5,59 para R$ 4,89",
+        "Transição só deve começar no fim de janeiro de 2027"
+      ]
+    },
+    {
+      "imagem": "especiais/img/pista-simples.jpg",
+      "credito_imagem": "Imagem ilustrativa · RyanMcGuire/Pixabay",
+      "chamada": "O problema é maior",
+      "titulo": "E o pedágio em pista simples?",
+      "itens": [
+        "Pelo Brasil, há praça de pedágio em pista simples",
+        "Sem terceira faixa para ultrapassar com segurança",
+        "Sem cronograma de duplicação à vista",
+        "Concessão sem fiscalização é só cobrança"
+      ]
+    },
+    {
+      "chamada": "Palavra do engenheiro",
+      "titulo": "Pedágio tem que virar obra",
+      "itens": [
+        "Contrato com metas claras e cronograma público",
+        "Fiscalização da ANTT com punição de verdade",
+        "Manutenção e ampliação antes de cobrar mais",
+        "E você, acha justo? Comente aqui"
+      ]
+    }
+  ],
+  "legenda": "PEDÁGIO EM PISTA ESBURACADA É JUSTO? 🛣️⚠️\n\nO jornal O Popular percorreu o trecho goiano da Rota do Pequi (BR-060/153) e encontrou buracos, remendos, deformações e pontos de alagamento em boa parte dos 180 km. O pior trecho fica entre Aparecida de Goiânia e Hidrolândia.\n\nForam 13 anos com a mesma concessionária. O contrato de 2014 previa duplicação e manutenção, mas em 2020 a empresa pediu para devolver a concessão. Agora a Lucena Infraestrutura venceu o novo leilão, com tarifa menor, e a transição só deve começar no fim de janeiro.\n\n🗣️ Minha opinião: o problema não é só aqui. Pelo Brasil, há concessões cobrando pedágio em pista simples, sem terceira faixa para ultrapassagem e sem cronograma de duplicação. Você não vê manutenção, não vê ampliação, só vê a cancela. Pedágio tem que virar obra: metas claras, cronograma público e fiscalização com punição de verdade.\n\n💬 E você, acha justo pagar pedágio em pista simples e esburacada? Comente!\n\nOferecimento: H2R Engenharia | (62) 3249-5980 | @h2rengenhariagoiania\n\nFonte dos dados: O Popular (21/12/2026)\n\n#pedagio #rodovias #br153 #infraestrutura #goias"
+}
