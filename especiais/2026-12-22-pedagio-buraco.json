@@ -4,7 +4,7 @@
   "titulo": "Pedágio em pista esburacada é justo?",
   "patrocinador": "H2R Engenharia",
   "tema": "vermelho",
-  "fonte": "Fontes: O Popular (21/12/2026), ANTT, B3, Agência iNFRA, Diário do Comércio. Opinião: Higor Siqueira",
+  "fonte": "Fontes: O Popular, ANTT e imprensa. Opinião: Higor Siqueira",
   "reel": false,
   "cards": [
     {
@@ -25,8 +25,6 @@
       ]
     },
     {
-      "imagem": "especiais/img/asfalto-trinca.jpg",
-      "credito_imagem": "Imagem ilustrativa · PublicDomainPictures/Pixabay",
       "chamada": "13 anos de Concebra",
       "titulo": "Contrato prometia, a pista não entregou",
       "itens": [
@@ -52,10 +50,9 @@
       "chamada": "Sentido sul · Rota Sertaneja",
       "titulo": "A Way assumiu, mas o buraco ficou",
       "itens": [
-        "Way assumiu o trecho goiano em março de 2026",
-        "Há equipes de manutenção, mas ainda tem muito buraco",
-        "Duplicação prevista fica quase toda em Minas Gerais",
-        "Em Goiás, a pista segue esperando"
+        "Way assumiu o trecho goiano em março",
+        "Tem manutenção, mas ainda tem muito buraco",
+        "Duplicação prevista: quase toda em Minas"
       ]
     },
     {
@@ -84,10 +81,9 @@
       "chamada": "O que a engenharia tem que cobrar",
       "titulo": "Pedágio só com contrato cumprido",
       "itens": [
-        "Metas de pavimento com prazo, como o contrato (PER) exige",
-        "ANTT fiscalizando e publicando os resultados",
-        "Pista simples pedagiada só com faixa adicional e cronograma",
-        "Engenheiro na pista, não só cancela na praça"
+        "Metas de pavimento com prazo (PER)",
+        "ANTT fiscalizando e publicando resultados",
+        "Pista simples só com faixa adicional e cronograma"
       ]
     },
     {
