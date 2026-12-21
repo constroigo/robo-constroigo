@@ -1,16 +1,16 @@
 {
-  "tag": "OPINIÃO",
+  "tag": "ALERTA DE ENGENHARIA",
   "local": "GOIÁS",
   "titulo": "Pedágio em pista esburacada é justo?",
   "patrocinador": "H2R Engenharia",
   "tema": "vermelho",
-  "fonte": "Fonte dos dados: jornal O Popular (21/12/2026). Opinião: Higor Siqueira",
+  "fonte": "Fontes: O Popular (21/12/2026), ANTT, B3, Agência iNFRA, Diário do Comércio. Opinião: Higor Siqueira",
   "reel": false,
   "cards": [
     {
       "imagem": "especiais/img/pedagio-buraco.jpg",
       "credito_imagem": "Imagem ilustrativa · odejacob/Pixabay",
-      "chamada": "Rota do Pequi · BR-060/153",
+      "chamada": "BR-060 e BR-153 em Goiás",
       "titulo": "Você acha justo pagar pedágio em pista esburacada?",
       "texto": "Sai a concessionária, ficam os buracos. E quem paga a conta é o motorista."
     },
@@ -27,7 +27,7 @@
     {
       "imagem": "especiais/img/asfalto-trinca.jpg",
       "credito_imagem": "Imagem ilustrativa · PublicDomainPictures/Pixabay",
-      "chamada": "13 anos de concessão",
+      "chamada": "13 anos de Concebra",
       "titulo": "Contrato prometia, a pista não entregou",
       "itens": [
         "2013: Triunfo vence o leilão",
@@ -37,25 +37,57 @@
       ]
     },
     {
-      "chamada": "O que vem agora",
-      "titulo": "Nova dona, mesma pista",
+      "chamada": "Quem cuida de quê",
+      "titulo": "A antiga Concebra virou 3 lotes",
       "itens": [
-        "Lucena Infraestrutura venceu o leilão em 11/12",
-        "Tarifa em Alexânia: de R$ 7,43 para R$ 6,49",
-        "Em Goianápolis: de R$ 5,59 para R$ 4,89",
-        "Transição só deve começar no fim de janeiro de 2027"
+        "Rota do Zebu (BR-262/MG): Way Concessões",
+        "Rota Sertaneja (BR-153, Hidrolândia–Itumbiara): Way",
+        "Rota do Pequi (BR-060/153, Brasília–Hidrolândia): Lucena",
+        "Mudou a placa da concessionária. E a pista?"
+      ]
+    },
+    {
+      "imagem": "especiais/img/asfalto-trinca.jpg",
+      "credito_imagem": "Imagem ilustrativa · PublicDomainPictures/Pixabay",
+      "chamada": "Sentido sul · Rota Sertaneja",
+      "titulo": "A Way assumiu, mas o buraco ficou",
+      "itens": [
+        "Way assumiu o trecho goiano em março de 2026",
+        "Há equipes de manutenção, mas ainda tem muito buraco",
+        "Duplicação prevista fica quase toda em Minas Gerais",
+        "Em Goiás, a pista segue esperando"
+      ]
+    },
+    {
+      "chamada": "Sentido norte · Rota do Pequi",
+      "titulo": "A Lucena chega com promessa de obra",
+      "itens": [
+        "Pedágio cai: Alexânia de R$ 7,43 para R$ 6,49",
+        "Contrato prevê quase 60 km de faixas adicionais",
+        "E o Contorno de Goiânia, com 43,5 km",
+        "Transição só começa no fim de janeiro de 2027"
+      ]
+    },
+    {
+      "chamada": "Alerta de engenharia",
+      "titulo": "Tapa-buraco não é manutenção",
+      "itens": [
+        "Sem drenagem, a água volta e o buraco também",
+        "Base comprometida pede fresagem e restauração, não remendo",
+        "Caminhão com excesso de peso destrói o pavimento: balança funcionando",
+        "Antes de recapear, ensaio: medir a deflexão e diagnosticar"
       ]
     },
     {
       "imagem": "especiais/img/pista-simples.jpg",
       "credito_imagem": "Imagem ilustrativa · RyanMcGuire/Pixabay",
-      "chamada": "O problema é maior",
-      "titulo": "E o pedágio em pista simples?",
+      "chamada": "O que a engenharia tem que cobrar",
+      "titulo": "Pedágio só com contrato cumprido",
       "itens": [
-        "Pelo Brasil, há praça de pedágio em pista simples",
-        "Sem terceira faixa para ultrapassar com segurança",
-        "Sem cronograma de duplicação à vista",
-        "Concessão sem fiscalização é só cobrança"
+        "Metas de pavimento com prazo, como o contrato (PER) exige",
+        "ANTT fiscalizando e publicando os resultados",
+        "Pista simples pedagiada só com faixa adicional e cronograma",
+        "Engenheiro na pista, não só cancela na praça"
       ]
     },
     {
@@ -63,11 +95,11 @@
       "titulo": "Pedágio tem que virar obra",
       "itens": [
         "Contrato com metas claras e cronograma público",
-        "Fiscalização da ANTT com punição de verdade",
+        "Fiscalização com punição de verdade",
         "Manutenção e ampliação antes de cobrar mais",
         "E você, acha justo? Comente aqui"
       ]
     }
   ],
-  "legenda": "PEDÁGIO EM PISTA ESBURACADA É JUSTO? 🛣️⚠️\n\nO jornal O Popular percorreu o trecho goiano da Rota do Pequi (BR-060/153) e encontrou buracos, remendos, deformações e pontos de alagamento em boa parte dos 180 km. O pior trecho fica entre Aparecida de Goiânia e Hidrolândia.\n\nForam 13 anos com a mesma concessionária. O contrato de 2014 previa duplicação e manutenção, mas em 2020 a empresa pediu para devolver a concessão. Agora a Lucena Infraestrutura venceu o novo leilão, com tarifa menor, e a transição só deve começar no fim de janeiro.\n\n🗣️ Minha opinião: o problema não é só aqui. Pelo Brasil, há concessões cobrando pedágio em pista simples, sem terceira faixa para ultrapassagem e sem cronograma de duplicação. Você não vê manutenção, não vê ampliação, só vê a cancela. Pedágio tem que virar obra: metas claras, cronograma público e fiscalização com punição de verdade.\n\n💬 E você, acha justo pagar pedágio em pista simples e esburacada? Comente!\n\nOferecimento: H2R Engenharia | (62) 3249-5980 | @h2rengenhariagoiania\n\nFonte dos dados: O Popular (21/12/2026)\n\n#pedagio #rodovias #br153 #infraestrutura #goias"
+  "legenda": "ALERTA DE ENGENHARIA: PEDÁGIO EM PISTA ESBURACADA É JUSTO? 🛣️⚠️\n\nO jornal O Popular percorreu o trecho goiano da Rota do Pequi (BR-060/153) e encontrou buracos, remendos, deformações e pontos de alagamento. O pior trecho fica entre Aparecida de Goiânia e Hidrolândia.\n\nA antiga Concebra, que ficou 13 anos com as BRs, virou três lotes: Rota do Zebu e Rota Sertaneja com a Way, e Rota do Pequi com a Lucena, que venceu o leilão em 11/12.\n\n⬇️ Sentido sul: a Way assumiu a BR-153 entre Hidrolândia e Itumbiara em março. Tem equipe de manutenção, mas ainda tem muito trecho esburacado. E a duplicação prevista fica quase toda em Minas.\n⬆️ Sentido norte: a Lucena chega com pedágio menor e promessa de faixas adicionais e do Contorno de Goiânia. A transição só começa no fim de janeiro.\n\n🔧 O alerta de engenharia: tapa-buraco não é manutenção. Sem drenagem, a água volta e o buraco também. Base comprometida pede restauração, não remendo. E sem balança funcionando, caminhão com excesso de peso destrói qualquer pavimento.\n\n🗣️ Minha opinião: pelo Brasil, há concessões cobrando pedágio em pista simples, sem terceira faixa e sem cronograma de duplicação. Pedágio tem que virar obra: metas claras, fiscalização da ANTT e engenheiro na pista, não só cancela na praça.\n\n💬 E você, acha justo pagar pedágio em pista esburacada? Comente!\n\nOferecimento: H2R Engenharia | (62) 3249-5980 | @h2rengenhariagoiania\n\nFontes: O Popular (21/12/2026), ANTT e imprensa especializada\n\n#pedagio #rodovias #br153 #engenhariacivil #goias"
 }
