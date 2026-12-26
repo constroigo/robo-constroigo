@@ -7,12 +7,56 @@
   "fonte": "Fonte: Rafael Setmaier (@setmaierengenharia)",
   "reel": false,
   "cards": [
-    {"imagem": "especiais/img/setmaier/rafael1.jpg","credito_imagem": "Imagem: reprodução @setmaierengenharia","chamada": "Quem mais atrasa a obra?","titulo": "O culpado pode ser você","texto": "O engenheiro Rafael Setmaier aponta os 3 vilões do cronograma."},
-    {"imagem": "especiais/img/setmaier/rafael2.jpg","credito_imagem": "Imagem: reprodução @setmaierengenharia","chamada": "1º vilão","titulo": "O cliente indeciso","texto": "“Muitas vezes o cliente está indeciso no que vai fazer. Essa indecisão vai travar a sua obra, vai atrasar.”"},
-    {"imagem": "especiais/img/setmaier/rafael3.jpg","credito_imagem": "Imagem: reprodução @setmaierengenharia","chamada": "2º vilão","titulo": "O arquiteto fora do prazo","texto": "“Se o arquiteto não tiver sinergia com a construtora para entregar as definições e os projetos no tempo do cronograma, ele vai atrasar.”"},
-    {"imagem": "especiais/img/setmaier/rafael4.jpg","credito_imagem": "Imagem: reprodução @setmaierengenharia","chamada": "3º vilão","titulo": "A construtora sem técnica","texto": "“Uma construtora que não tem capacidade técnica para executar uma obra.” Obra grande exige experiência."},
-    {"chamada": "Dicas Constrói GO","titulo": "Como não atrasar a sua obra","itens": ["Defina acabamentos e escolhas antes de começar","Projetos compatibilizados e com data de entrega","Confira as obras já entregues pela construtora","Mudança no meio do caminho custa prazo e dinheiro"]},
-    {"imagem": "especiais/img/setmaier/rafael5.jpg","credito_imagem": "Imagem: reprodução @setmaierengenharia","chamada": "O papel de quem constrói","titulo": "Entender o tempo das decisões","texto": "“Você precisa monitorar as decisões dos clientes nas escolhas e as entregas dos arquitetos.” E na sua obra, quem atrasou? Siga @setmaierengenharia"}
+    {
+      "imagem": "especiais/img/setmaier/rafael1.jpg",
+      "credito_imagem": "Imagem: reprodução @setmaierengenharia",
+      "chamada": "Quem mais atrasa a obra?",
+      "titulo": "O culpado pode ser você",
+      "texto": "O engenheiro Rafael Setmaier aponta os 3 vilões do cronograma.",
+      "posicao_imagem": "center 28%"
+    },
+    {
+      "imagem": "especiais/img/setmaier/rafael2.jpg",
+      "credito_imagem": "Imagem: reprodução @setmaierengenharia",
+      "chamada": "1º vilão",
+      "titulo": "1º O cliente indeciso",
+      "texto": "“Muitas vezes o cliente está indeciso no que vai fazer. Essa indecisão vai travar a sua obra, vai atrasar.”",
+      "posicao_imagem": "center 28%"
+    },
+    {
+      "imagem": "especiais/img/setmaier/rafael3.jpg",
+      "credito_imagem": "Imagem: reprodução @setmaierengenharia",
+      "chamada": "2º vilão",
+      "titulo": "2º O arquiteto fora do prazo",
+      "texto": "“Se o arquiteto não tiver sinergia com a construtora para entregar as definições e os projetos no tempo do cronograma, ele vai atrasar.”",
+      "posicao_imagem": "center 28%"
+    },
+    {
+      "imagem": "especiais/img/setmaier/rafael4.jpg",
+      "credito_imagem": "Imagem: reprodução @setmaierengenharia",
+      "chamada": "3º vilão",
+      "titulo": "3º A construtora sem técnica",
+      "texto": "“Uma construtora que não tem capacidade técnica para executar uma obra.” Obra grande exige experiência.",
+      "posicao_imagem": "center 28%"
+    },
+    {
+      "chamada": "Dicas Constrói GO",
+      "titulo": "Como não atrasar a sua obra",
+      "itens": [
+        "Defina acabamentos e escolhas antes de começar",
+        "Projetos compatibilizados e com data de entrega",
+        "Confira as obras já entregues pela construtora",
+        "Mudança no meio do caminho custa prazo e dinheiro"
+      ]
+    },
+    {
+      "imagem": "especiais/img/setmaier/rafael5.jpg",
+      "credito_imagem": "Imagem: reprodução @setmaierengenharia",
+      "chamada": "O papel de quem constrói",
+      "titulo": "Entender o tempo das decisões",
+      "texto": "“Você precisa monitorar as decisões dos clientes nas escolhas e as entregas dos arquitetos.” E na sua obra, quem atrasou? Siga @setmaierengenharia",
+      "posicao_imagem": "center 28%"
+    }
   ],
   "legenda": "QUEM MAIS ATRASA UMA OBRA? O CULPADO PODE SER VOCÊ 🏗️⏳\n\nO engenheiro Rafael Setmaier (@setmaierengenharia) aponta os 3 vilões do cronograma:\n\n1️⃣ O cliente indeciso: a indecisão trava a obra.\n2️⃣ O arquiteto fora do prazo: sem sinergia com a construtora, as definições e os projetos não chegam no tempo do cronograma.\n3️⃣ A construtora sem técnica: obra grande exige experiência e capacidade de execução.\n\nPara ele, quem constrói precisa entender o tempo das decisões: monitorar as escolhas do cliente e as entregas dos arquitetos.\n\n✅ Dica Constrói GO: defina acabamentos antes de começar, cobre projetos compatibilizados com data de entrega e confira as obras que a construtora já entregou.\n\n💬 E na sua obra, quem atrasou? Conta nos comentários!\n\nOferecimento: Setmaier Engenharia | @setmaierengenharia\n\n#construcaocivil #engenhariacivil #cronograma #altopadrao #goiania"
 }
