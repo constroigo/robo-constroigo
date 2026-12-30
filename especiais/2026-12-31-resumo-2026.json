@@ -4,31 +4,63 @@
   "titulo": "2026 em obras: o ano da construção civil e pesada",
   "patrocinador": "H2R Engenharia",
   "tema": "azul",
-  "fonte": "Fontes: SindusCon-SP/FGV IBRE, Abdib, Banco Central, Sobratema, Sinduscon-GO, CBIC, Prefeitura de Goiânia",
+  "fonte": "Fontes: SindusCon-SP/FGV, Abdib, BC, Sobratema, Sinduscon-GO e CBIC",
   "reel": false,
   "cards": [
-    {"imagem":"especiais/img/jornada-obra.jpg","credito_imagem":"Imagem ilustrativa · joffi/Pixabay","chamada":"Retrospectiva 2026","titulo":"O ano da construção civil e pesada","texto":"Juros altos de um lado, MCMV e infraestrutura do outro. Veja os números que marcaram o ano."},
-    {"chamada":"Construção civil","titulo":"Cresceu, mas menos que o previsto","itens":[
-      "PIB da construção: +1,4% em 2026 (previsão era 2,7%)",
-      "Mais de 193 mil vagas formais criadas no ano",
-      "MCMV: lançamentos +17,6% e vendas +17,7%",
-      "Demais padrões: lançamentos caíram 11,3%"]},
-    {"imagem":"especiais/img/terraplenagem-frota.jpg","credito_imagem":"Imagem ilustrativa · coldironexcavation/Pixabay","chamada":"Construção pesada","titulo":"Infraestrutura bateu recorde","itens":[
-      "R$ 300 bilhões investidos, o maior volume desde 2010",
-      "De cada R$ 10 investidos, R$ 8 vieram do setor privado",
-      "Cerca de 38,5 mil máquinas da linha amarela vendidas",
-      "Dezembro de leilões de rodovias, como a Rota do Pequi"]},
-    {"chamada":"Juros e custos","titulo":"O dinheiro caro pesou na obra","itens":[
-      "Selic ficou em 15% até março e fechou o ano em 13,75%",
-      "CUB-GO subiu 7,5% em 12 meses (até agosto)",
-      "Escala 5×2 começou em 16/12: hora produtiva +25%",
-      "39% das empresas citam falta de mão de obra qualificada"]},
-    {"imagem":"especiais/img/pavimentacao-equipe.jpg","credito_imagem":"Imagem ilustrativa · sumanamul15/Pixabay","chamada":"Em Goiás","titulo":"O ano nas nossas obras","itens":[
-      "Goiânia: 550 km de vias recapeadas em dois anos",
-      "BR-060/153: nova concessionária na Rota do Pequi",
-      "MCMV: teto em Goiânia sobe para R$ 280 mil",
-      "Habite-se passa a ser exigido para averbar em 2027"]},
-    {"chamada":"2026 em uma frase","titulo":"MCMV e infraestrutura seguraram a obra. Os juros travaram o resto.","texto":"E para você, como foi 2026? Qual foi a sua maior obra do ano? Conta nos comentários!"}
+    {
+      "imagem": "especiais/img/jornada-obra.jpg",
+      "credito_imagem": "Imagem ilustrativa · joffi/Pixabay",
+      "chamada": "Retrospectiva 2026",
+      "titulo": "O ano da construção civil e pesada",
+      "texto": "Juros altos de um lado, MCMV e infraestrutura do outro. Veja os números que marcaram o ano."
+    },
+    {
+      "chamada": "Construção civil",
+      "titulo": "Cresceu, mas menos que o previsto",
+      "itens": [
+        "PIB da construção: +1,4% em 2026 (previsão era 2,7%)",
+        "Mais de 193 mil vagas formais criadas no ano",
+        "MCMV: lançamentos +17,6% e vendas +17,7%",
+        "Demais padrões: lançamentos caíram 11,3%"
+      ]
+    },
+    {
+      "imagem": "especiais/img/terraplenagem-frota.jpg",
+      "credito_imagem": "Imagem ilustrativa · coldironexcavation/Pixabay",
+      "chamada": "Construção pesada",
+      "titulo": "Infraestrutura bateu recorde",
+      "itens": [
+        "R$ 300 bilhões investidos, o maior volume desde 2010",
+        "De cada R$ 10 investidos, R$ 8 vieram do setor privado",
+        "Cerca de 38,5 mil máquinas da linha amarela vendidas"
+      ]
+    },
+    {
+      "chamada": "Juros e custos",
+      "titulo": "O dinheiro caro pesou na obra",
+      "itens": [
+        "Selic ficou em 15% até março e fechou o ano em 13,75%",
+        "CUB-GO subiu 7,5% em 12 meses (até agosto)",
+        "Escala 5×2 começou em 16/12: hora produtiva +25%",
+        "39% das empresas citam falta de mão de obra qualificada"
+      ]
+    },
+    {
+      "imagem": "especiais/img/pavimentacao-equipe.jpg",
+      "credito_imagem": "Imagem ilustrativa · sumanamul15/Pixabay",
+      "chamada": "Em Goiás",
+      "titulo": "O ano nas nossas obras",
+      "itens": [
+        "Goiânia: 550 km de vias recapeadas em dois anos",
+        "BR-060/153: nova concessionária na Rota do Pequi",
+        "MCMV: teto em Goiânia sobe para R$ 280 mil"
+      ]
+    },
+    {
+      "chamada": "2026 em uma frase",
+      "titulo": "MCMV e infraestrutura seguraram a obra. Os juros travaram o resto.",
+      "texto": "E para você, como foi 2026? Qual foi a sua maior obra do ano? Conta nos comentários!"
+    }
   ],
   "legenda": "2026 EM OBRAS: O ANO DA CONSTRUÇÃO CIVIL E PESADA 🏗️📊\n\n🏠 Construção civil: o PIB do setor deve fechar 2026 com alta de 1,4%, abaixo dos 2,7% previstos no início do ano (SindusCon-SP/FGV IBRE). Foram mais de 193 mil vagas formais. O Minha Casa, Minha Vida puxou o mercado, com lançamentos +17,6%, enquanto os demais padrões caíram 11,3%.\n\n🚜 Construção pesada: a infraestrutura bateu recorde, com R$ 300 bilhões investidos, o maior volume desde 2010 (Abdib), e 8 de cada 10 reais vindos do setor privado. A linha amarela vendeu cerca de 38,5 mil máquinas (Sobratema).\n\n💸 Juros e custos: a Selic ficou em 15% até março e fechou o ano em 13,75%. O CUB-GO subiu 7,5% em 12 meses e a escala 5×2 começou em 16/12, encarecendo a hora produtiva.\n\n📍 Em Goiás: 550 km de vias recapeadas em Goiânia, nova concessionária na BR-060/153 e teto do MCMV maior na capital.\n\nResumo do ano: MCMV e infraestrutura seguraram a obra. Os juros travaram o resto.\n\n💬 Qual foi a sua maior obra de 2026? Conta nos comentários!\n\nOferecimento: H2R Engenharia | (62) 3249-5980 | @h2rengenhariagoiania\n\n#retrospectiva2026 #construcaocivil #infraestrutura #engenhariacivil #goias"
 }
