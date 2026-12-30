@@ -7,21 +7,48 @@
   "fonte": "Fonte: H2R Engenharia (@h2rengenhariagoiania)",
   "reel": false,
   "cards": [
-    {"imagem":"especiais/img/operario-epi.jpg","credito_imagem":"Imagem ilustrativa","chamada":"Marca histórica","titulo":"+ de 1.000 dias sem acidentes de trabalho","texto":"A H2R Engenharia fecha 2026 com mais de mil dias de segurança nas obras."},
-    {"chamada":"Mais de 1.000 dias","titulo":"Quase 3 anos sem acidentes","itens":[
-      "Mais de 1.000 dias de obras sem acidente de trabalho",
-      "Em obras industriais, galpões e terraplenagem",
-      "Resultado de cada operário, encarregado e engenheiro"]},
-    {"chamada":"Certificações em 2026","titulo":"Segurança e qualidade com método","itens":[
-      "Recertificação ISO 9001 e PBQP-H em setembro",
-      "Auditoria da ISO 45001 concluída em dezembro",
-      "A ISO 45001 é a norma de gestão de saúde e segurança do trabalho"]},
-    {"imagem":"especiais/img/pavimentacao-equipe.jpg","credito_imagem":"Imagem ilustrativa · sumanamul15/Pixabay","chamada":"Como se chega lá","titulo":"Segurança é rotina, não sorte","itens":[
-      "Planejar a tarefa antes de executar",
-      "EPI e proteção coletiva em todas as frentes",
-      "Treinamento e diálogo de segurança com a equipe",
-      "Registrar, investigar e corrigir até os quase acidentes"]},
-    {"chamada":"Obrigado, equipe!","titulo":"O melhor resultado é todo mundo voltar para casa","texto":"Parabéns a todos que constroem com a H2R. Que venham os próximos mil dias! Siga @h2rengenhariagoiania"}
+    {
+      "imagem": "img/h2r-higor-jose.jpg",
+      "credito_imagem": "Arquivo H2R",
+      "chamada": "Marca histórica",
+      "titulo": "+ de 1.000 dias sem acidentes de trabalho",
+      "texto": "A H2R Engenharia fecha 2026 com mais de mil dias de segurança nas obras."
+    },
+    {
+      "chamada": "Mais de 1.000 dias",
+      "titulo": "Quase 3 anos sem acidentes",
+      "itens": [
+        "Mais de 1.000 dias de obras sem acidente de trabalho",
+        "Em obras industriais, galpões e terraplenagem",
+        "Resultado de cada operário, encarregado e engenheiro"
+      ]
+    },
+    {
+      "chamada": "Certificações em 2026",
+      "titulo": "Segurança e qualidade com método",
+      "itens": [
+        "Recertificação ISO 9001 e PBQP-H em setembro",
+        "Auditoria da ISO 45001 concluída em dezembro",
+        "A ISO 45001 é a norma de gestão de saúde e segurança do trabalho"
+      ]
+    },
+    {
+      "imagem": "especiais/img/pavimentacao-equipe.jpg",
+      "credito_imagem": "Imagem ilustrativa · sumanamul15/Pixabay",
+      "chamada": "Como se chega lá",
+      "titulo": "Segurança é rotina, não sorte",
+      "itens": [
+        "Planejar a tarefa antes de executar",
+        "EPI e proteção coletiva em todas as frentes",
+        "Treinamento e diálogo de segurança com a equipe",
+        "Registrar, investigar e corrigir até os quase acidentes"
+      ]
+    },
+    {
+      "chamada": "Obrigado, equipe!",
+      "titulo": "O melhor resultado é todo mundo voltar para casa",
+      "texto": "Parabéns a todos que constroem com a H2R. Que venham os próximos mil dias! Siga @h2rengenhariagoiania"
+    }
   ],
-  "legenda": "+ DE 1.000 DIAS SEM ACIDENTES DE TRABALHO 🦺👷\n\nA H2R Engenharia fecha 2026 com uma marca histórica: mais de 1.000 dias de obras sem acidente de trabalho. São quase três anos de segurança em obras industriais, galpões e terraplenagem em Goiás.\n\nE o ano também foi de certificação: em setembro, a empresa concluiu a recertificação ISO 9001 e PBQP-H, e em dezembro, a auditoria da ISO 45001, a norma de gestão de saúde e segurança do trabalho.\n\nSegurança não é sorte, é rotina: planejar a tarefa, usar EPI e proteção coletiva, treinar a equipe e corrigir até os quase acidentes.\n\nO melhor resultado de uma obra é todo mundo voltar para casa. Parabéns, equipe H2R! Que venham os próximos mil dias. 👏\n\nOferecimento: H2R Engenharia | (62) 3249-5980 | @h2rengenhariagoiania\n\n#segurancadotrabalho #iso45001 #engenhariacivil #construcaocivil #goias"
+  "legenda": "+ DE 1.000 DIAS SEM ACIDENTES DE TRABALHO 🦺👷\n\nA H2R Engenharia fecha 2026 com uma marca histórica: mais de 1.000 dias de obras sem acidente de trabalho. São quase três anos de segurança em obras industriais, galpões e terraplenagem em Goiás.\n\nE o ano também foi de certificação: em setembro, a empresa concluiu a recertificação ISO 9001 e PBQP-H, e em dezembro, a auditoria da ISO 45001, a norma de gestão de saúde e segurança do trabalho.\n\nSegurança não é sorte, é rotina: planejar a tarefa, usar EPI e proteção coletiva, treinar a equipe e corrigir até os quase acidentes.\n\nO melhor resultado de uma obra é todo mundo voltar para casa. Parabéns, equipe H2R! Que venham os próximos mil dias. 👏\n\n📸 Na capa, Higor Siqueira e o sócio José Rezende de Siqueira Filho.\n\nOferecimento: H2R Engenharia | (62) 3249-5980 | @h2rengenhariagoiania\n\n#segurancadotrabalho #iso45001 #engenhariacivil #construcaocivil #goias"
 }
